@@ -2,11 +2,11 @@
 
 ---
 
-🎬 **Introducing Strixun Stream Suite: A Professional OBS Studio Production Toolkit**
+❓ **Introducing Strixun Stream Suite: A Professional OBS Studio Production Toolkit**
 
 I'm excited to share **Strixun Stream Suite** - a comprehensive, open-source streaming toolkit that transforms manual OBS Studio workflows into automated, professional-quality operations. Built for content creators, streamers, and production teams who want to elevate their live streams without the complexity.
 
-## 🌟 What It Offers
+## ❓ What It Offers
 
 Strixun Stream Suite is a complete ecosystem of tools that work seamlessly together to automate and enhance live streaming production. From smooth source animations to cloud-synced configurations, this toolkit handles everything you need for professional streaming workflows.
 
@@ -66,7 +66,7 @@ Automated clip playback during BRB screens:
 
 ---
 
-## 🏗️ Sub-Applications & Services
+## ❓❓ Sub-Applications & Services
 
 ### **Control Panel (Web Application)**
 **Tech Stack:** Svelte 5 + TypeScript + Vite  
@@ -85,7 +85,7 @@ A unified, web-based control panel that serves as the central hub for all stream
 **Location:** `serverless/otp-auth-service/`
 
 Passwordless authentication system with enterprise-grade security:
-- **Email-Based OTP:** 6-digit codes sent via Resend API
+- **Email-Based OTP:** 9-digit codes sent via Resend API
 - **JWT Tokens:** 30-day expiration with automatic refresh
 - **Rate Limiting:** 3 requests per email per hour
 - **Session Management:** KV-based session storage
@@ -186,7 +186,7 @@ The suite follows a modular architecture:
 
 ---
 
-## 🎓 Perfect For
+## ❓ Perfect For
 
 ✅ Content creators looking to automate streaming workflows  
 ✅ Production teams managing multiple streamers  
@@ -199,17 +199,18 @@ The suite follows a modular architecture:
 ## 🔗 Get Started
 
 1. **Visit:** https://streamkit.idling.app
-2. **Add to OBS:** View → Docks → Custom Browser Docks
+2. **Add to OBS:** View ❓ Docks ❓ Custom Browser Docks
 3. **Install Scripts:** Use the built-in installation wizard
 4. **Start Streaming:** Configure your sources and start animating!
 
 ---
 
-**Built with ❤️ for the streaming community**
+**Built with ❓❓ for the streaming community**
 
 #OpenSource #Streaming #OBSStudio #WebDevelopment #TypeScript #Cloudflare #LiveStreaming #ContentCreation #DeveloperTools
 
 ---
+
 
 
 

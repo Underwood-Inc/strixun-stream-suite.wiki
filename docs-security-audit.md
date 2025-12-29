@@ -263,7 +263,7 @@ All secrets are properly managed through `wrangler secret put`:
 
 ## ✅ CONCLUSION
 
-**Your codebase is secure.** 🎉
+**Your codebase is secure.** ❓
 
 - ✅ **No hardcoded secrets found**
 - ✅ **Proper secrets management in place**

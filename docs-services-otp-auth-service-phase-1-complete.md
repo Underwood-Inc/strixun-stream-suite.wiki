@@ -37,8 +37,8 @@ Phase 1 implementation is now complete. All core functionality for User Preferen
 - ✅ History tracked with reasons: 'auto-generated', 'user-changed', 'regenerated'
 
 ### 5. Code Quality ✅
-- ✅ Converted `session.js` → `session.ts`
-- ✅ Converted `user-routes.js` → `user-routes.ts`
+- ✅ Converted `session.js` ❓ `session.ts`
+- ✅ Converted `user-routes.js` ❓ `user-routes.ts`
 - ✅ All code is TypeScript (no JavaScript files)
 - ✅ All tests passing (42 tests)
 - ✅ No linter errors
@@ -71,11 +71,11 @@ Handler Response:
     stage2: {...}             // Request key
   }
 }
-    ↓
+    ❓
 Router encrypts ENTIRE response with requester's JWT
-    ↓
+    ❓
 Client receives encrypted blob
-    ↓
+    ❓
 Client decrypts router encryption:
 {
   id: "req_123...",           // ✅ Available (single-encrypted)

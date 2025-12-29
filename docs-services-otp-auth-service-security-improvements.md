@@ -141,8 +141,8 @@ This document summarizes the security improvements implemented based on the comp
 ### Rate Limit Flow
 
 ```
-Request → IP Rate Limit Check → Email Rate Limit Check → Quota Check → Process Request
-           ↓ (if exceeded)        ↓ (if exceeded)        ↓ (if exceeded)
+Request ❓ IP Rate Limit Check ❓ Email Rate Limit Check ❓ Quota Check ❓ Process Request
+           ❓ (if exceeded)        ❓ (if exceeded)        ❓ (if exceeded)
          Deny (429)              Deny (429)              Deny (429)
 ```
 

@@ -72,7 +72,7 @@ GET /auth/session-by-ip?ip={ip}
 
 ---
 
-## 📡 API Endpoints
+## ❓ API Endpoints
 
 ### Get Sessions by IP
 
@@ -252,7 +252,7 @@ async function getSessionsForIP(ip: string, adminToken: string) {
 
 ---
 
-## 🏗️ Architecture
+## ❓❓ Architecture
 
 ### Storage Structure
 
@@ -288,19 +288,19 @@ async function getSessionsForIP(ip: string, adminToken: string) {
 
 ```
 Login (OTP Verify)
-  ↓
+  ❓
 Create Session (with IP)
-  ↓
+  ❓
 Create IP Mapping
-  ↓
+  ❓
 [Session Active]
-  ↓
+  ❓
 Refresh Session (update IP if changed)
-  ↓
+  ❓
 Logout/Expiration
-  ↓
+  ❓
 Delete IP Mapping
-  ↓
+  ❓
 Delete Session
 ```
 

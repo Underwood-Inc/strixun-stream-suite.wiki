@@ -76,7 +76,7 @@
 
 ---
 
-## 🔌 Router Integration
+## ❓ Router Integration
 
 ### ✅ Game Routes Router (`router/game-routes.js`)
 - ✅ Route matching for `/game/*` paths
@@ -136,7 +136,7 @@
 
 ---
 
-## 💾 Storage
+## ❓ Storage
 
 All data stored in **Cloudflare KV**:
 - Save states: `game_save_{userId}_{characterId}`
@@ -169,5 +169,5 @@ All data stored in **Cloudflare KV**:
 
 ---
 
-**Status**: All API endpoints implemented and ready for client integration! 🎉
+**Status**: All API endpoints implemented and ready for client integration! ❓
 

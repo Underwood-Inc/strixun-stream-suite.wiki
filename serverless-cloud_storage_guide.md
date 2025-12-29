@@ -81,7 +81,7 @@ Option B: **Integrate into Existing Panel**
 - Add to your control panel HTML
 - Ensure scripts are loaded in the correct order
 
-## 📖 Usage Examples
+## ❓ Usage Examples
 
 ### JavaScript API
 
@@ -213,15 +213,15 @@ The cloud storage system integrates seamlessly with your existing multi-layer st
 
 ```
 ┌─────────────────────────────────────┐
-│       Cloud Storage (NEW!)          │ ← Cross-device backup
+│       Cloud Storage (NEW!)          │ ❓ Cross-device backup
 ├─────────────────────────────────────┤
-│       OBS Persistent Data           │ ← Cross-client sync
+│       OBS Persistent Data           │ ❓ Cross-client sync
 ├─────────────────────────────────────┤
-│       IndexedDB (Primary)           │ ← Survives cache clears
+│       IndexedDB (Primary)           │ ❓ Survives cache clears
 ├─────────────────────────────────────┤
-│       localStorage (Backup)         │ ← Synced on every write
+│       localStorage (Backup)         │ ❓ Synced on every write
 ├─────────────────────────────────────┤
-│       Recovery Snapshot             │ ← Emergency recovery
+│       Recovery Snapshot             │ ❓ Emergency recovery
 └─────────────────────────────────────┘
 ```
 
@@ -263,7 +263,7 @@ localStorage:
 └── sss_last_cloud_sync                  // Last sync timestamp
 ```
 
-## 🎓 Advanced Usage
+## ❓ Advanced Usage
 
 ### Custom API URL at Runtime
 ```javascript
@@ -309,14 +309,14 @@ CloudStorage.applyCloudSave(saveData, false);
 
 See `serverless/README.md` for complete API endpoint documentation.
 
-## 🆘 Support
+## ❓ Support
 
 - **Worker Logs:** `wrangler tail`
 - **Browser Console:** Check for errors and debug messages
 - **KV Dashboard:** View/edit data at Cloudflare dashboard
 - **GitHub Issues:** Report bugs and feature requests
 
-## 📜 License
+## ❓ License
 
 Part of the Strixun Stream Suite
 

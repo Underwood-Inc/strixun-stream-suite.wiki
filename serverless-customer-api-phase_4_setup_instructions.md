@@ -32,7 +32,7 @@ wrangler kv namespace create "CUSTOMER_API_KV"
 
 **Expected Output:**
 ```
-🌀  Creating namespace with title "CUSTOMER_API_KV"
+❓  Creating namespace with title "CUSTOMER_API_KV"
 ✨  Success!
 Add the following to your configuration file in your kv_namespaces array:
 { binding = "CUSTOMER_KV", id = "abc123def456ghi789..." }
@@ -53,7 +53,7 @@ Open `serverless/customer-api/wrangler.toml` and replace `PLACEHOLDER_ID` with t
 ```toml
 [[kv_namespaces]]
 binding = "CUSTOMER_KV"
-id = "abc123def456ghi789..."  # ← Replace PLACEHOLDER_ID with your actual ID
+id = "abc123def456ghi789..."  # ❓ Replace PLACEHOLDER_ID with your actual ID
 ```
 
 ---
@@ -141,8 +141,8 @@ The GitHub workflow will automatically:
 #### Option A: Via Cloudflare Dashboard (Recommended)
 
 1. Go to [Cloudflare Dashboard](https://dash.cloudflare.com)
-2. Navigate to **Workers & Pages** → **strixun-customer-api**
-3. Go to **Settings** → **Triggers** → **Routes**
+2. Navigate to **Workers & Pages** ❓ **strixun-customer-api**
+3. Go to **Settings** ❓ **Triggers** ❓ **Routes**
 4. Click **Add Route**
 5. Enter: `customer.idling.app/*`
 6. Select zone: `idling.app`
@@ -228,7 +228,7 @@ wrangler dev
 
 ---
 
-## 🚨 Troubleshooting
+## ❓ Troubleshooting
 
 ### Error: "JWT_SECRET environment variable is required"
 
@@ -255,7 +255,7 @@ wrangler secret put JWT_SECRET
 
 **Solution:**
 1. Check DNS records in Cloudflare Dashboard
-2. Verify route is configured in Workers & Pages → Routes
+2. Verify route is configured in Workers & Pages ❓ Routes
 3. Wait a few minutes for DNS propagation
 4. Check zone name matches: `idling.app`
 

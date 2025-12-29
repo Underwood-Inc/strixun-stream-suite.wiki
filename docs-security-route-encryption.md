@@ -17,7 +17,7 @@ The Per-Route Encryption System provides:
 
 ---
 
-## 🏗️ Architecture
+## ❓❓ Architecture
 
 ### Encryption Strategies
 
@@ -322,7 +322,7 @@ Encrypted responses include:
 
 ---
 
-## 🛠️ Configuration
+## ❓❓ Configuration
 
 ### Environment Variables
 

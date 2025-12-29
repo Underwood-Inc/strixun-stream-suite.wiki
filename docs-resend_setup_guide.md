@@ -91,7 +91,7 @@ Value: (provided by Resend)
 
 ---
 
-## ☁️ Step 4: Add API Key to Cloudflare Workers
+## ❓❓ Step 4: Add API Key to Cloudflare Workers
 
 ### 4.1 Install Wrangler CLI (If Not Already Installed)
 
@@ -273,7 +273,7 @@ https://your-worker.your-subdomain.workers.dev/test/email?to=your@email.com
 - **Automatic upgrade** if you exceed (you'll be notified)
 
 ### 6.3 Set Up Alerts (Optional)
-1. Go to **"Settings"** → **"Notifications"**
+1. Go to **"Settings"** ❓ **"Notifications"**
 2. Enable email alerts for:
    - Usage approaching limits
    - Failed deliveries

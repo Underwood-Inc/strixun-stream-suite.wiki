@@ -32,18 +32,18 @@ The account recovery system ensures that customer accounts persist indefinitely 
 
 ```
 1. User signs in/up with email: user@example.com
-   ↓
+   ❓
 2. ensureCustomerAccount() is called:
    - Checks for existing customer by email
    - Finds customer account: cust_abc123
    - Reactivates customer if status was 'suspended' or 'cancelled'
    - Returns recovered customerId: cust_abc123
-   ↓
+   ❓
 3. getOrCreateUser() is called with recovered customerId:
    - User account doesn't exist (was deleted/expired)
    - Creates new user account with recovered customerId
    - Links user to existing customer account
-   ↓
+   ❓
 4. Result:
    - Customer account: ✅ Recovered and reactivated
    - User account: ✅ Recreated with recovered customerId
@@ -54,11 +54,11 @@ The account recovery system ensures that customer accounts persist indefinitely 
 
 ```
 1. User signs in with email: user@example.com
-   ↓
+   ❓
 2. ensureCustomerAccount() finds existing customer
    - Returns existing customerId
    - Reactivates if needed
-   ↓
+   ❓
 3. getOrCreateUser() finds existing user
    - Updates lastLogin timestamp
    - Resets TTL (extends account lifetime)
@@ -69,16 +69,16 @@ The account recovery system ensures that customer accounts persist indefinitely 
 
 ```
 1. User signs up with email: newuser@example.com
-   ↓
+   ❓
 2. ensureCustomerAccount() finds no existing customer
    - Creates new customer account
    - Stores email-to-customerId mapping (no TTL)
    - Returns new customerId
-   ↓
+   ❓
 3. getOrCreateUser() finds no existing user
    - Creates new user account (1-year TTL)
    - Links to new customer account
-   ↓
+   ❓
 4. Result:
    - Customer account: ✅ Created (persists indefinitely)
    - User account: ✅ Created (1-year TTL)
@@ -245,17 +245,17 @@ cust_{customerId}_preferences_{userId}   # User preferences (1-year TTL)
 
 1. **Email Lookup:**
    ```
-   email_to_customer_{emailHash} → customerId
+   email_to_customer_{emailHash} ❓ customerId
    ```
 
 2. **Customer Recovery:**
    ```
-   customer_{customerId} → CustomerData
+   customer_{customerId} ❓ CustomerData
    ```
 
 3. **User Recreation:**
    ```
-   cust_{customerId}_user_{emailHash} → UserData (new, 1-year TTL)
+   cust_{customerId}_user_{emailHash} ❓ UserData (new, 1-year TTL)
    ```
 
 ---

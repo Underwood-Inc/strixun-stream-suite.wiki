@@ -56,7 +56,7 @@ This document lists **ALL** origins that should be included in the `ALLOWED_ORIG
 
 ---
 
-## 🏠 Development/Local Origins
+## ❓ Development/Local Origins
 
 10. **`http://localhost:5173`** ✅
     - Vite default development server
@@ -102,7 +102,7 @@ https://auth.idling.app,https://api.idling.app,https://customer.idling.app,https
 - `https://auth.idling.app` - Primary consumer
 - `http://localhost:5173` - Local development
 
-### 🟠 HIGH (Should Include)
+### ❓ HIGH (Should Include)
 - `https://api.idling.app` - Main API worker
 - `https://customer.idling.app` - Same-origin
 - `https://game.idling.app` - Game API integration
@@ -188,14 +188,14 @@ https://*.idling.app,http://localhost:*
 | Origin | Priority | Production | Development | Notes |
 |--------|----------|-----------|-------------|-------|
 | `https://auth.idling.app` | 🔴 CRITICAL | ✅ | ✅ | Primary consumer |
-| `https://api.idling.app` | 🟠 HIGH | ✅ | ✅ | Main API worker |
-| `https://customer.idling.app` | 🟠 HIGH | ✅ | ✅ | Same-origin |
-| `https://game.idling.app` | 🟠 HIGH | ✅ | ✅ | Game API |
-| `https://mods.idling.app` | 🟠 HIGH | ✅ | ✅ | Mods API |
+| `https://api.idling.app` | ❓ HIGH | ✅ | ✅ | Main API worker |
+| `https://customer.idling.app` | ❓ HIGH | ✅ | ✅ | Same-origin |
+| `https://game.idling.app` | ❓ HIGH | ✅ | ✅ | Game API |
+| `https://mods.idling.app` | ❓ HIGH | ✅ | ✅ | Mods API |
 | `https://s.idling.app` | 🟡 MEDIUM | ✅ | ✅ | URL shortener |
 | `https://chat.idling.app` | 🟡 MEDIUM | ✅ | ✅ | Chat signaling |
-| `https://idling.app` | 🟠 HIGH | ✅ | ✅ | Main website |
-| `https://www.idling.app` | 🟠 HIGH | ✅ | ✅ | WWW subdomain |
+| `https://idling.app` | ❓ HIGH | ✅ | ✅ | Main website |
+| `https://www.idling.app` | ❓ HIGH | ✅ | ✅ | WWW subdomain |
 | `http://localhost:5173` | 🔴 CRITICAL | ❌ | ✅ | Vite dev server |
 | `http://localhost:3000` | 🟡 MEDIUM | ❌ | ✅ | Alternative dev |
 | `http://localhost:5174` | 🟡 MEDIUM | ❌ | ✅ | Alternative Vite |

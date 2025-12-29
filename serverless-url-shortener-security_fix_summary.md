@@ -6,7 +6,7 @@
 
 ---
 
-## 🚨 Issue Identified
+## ❓ Issue Identified
 
 A security vulnerability was identified and fixed. Encryption keys are now managed securely via build-time injection only.
 

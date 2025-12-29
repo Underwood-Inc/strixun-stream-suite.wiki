@@ -66,7 +66,7 @@ The Mods Hub is a mod hosting platform similar to Modrinth, built with React, Ty
 #### Authentication
 - ✅ **Login Page** (`/login`)
   - OTP-based authentication
-  - Email verification with 6-digit code
+  - Email verification with 9-digit code
   - JWT token generation (30-day expiration)
   - Session restoration via IP address
 
@@ -123,7 +123,7 @@ The Mods Hub is a mod hosting platform similar to Modrinth, built with React, Ty
 
 ---
 
-### 👑 Admin Features (Super Admin Only)
+### ❓ Admin Features (Super Admin Only)
 
 #### Admin Panel (`/admin`)
 - ✅ **Mod Triage Interface**
@@ -218,12 +218,12 @@ if (isSuperAdminEmail(email, env) || mod.authorId === auth.userId) {
 ## 📊 Mod Status Workflow
 
 ```
-draft → pending → approved → published
-                ↓
-         changes_requested → (user updates) → pending
-                ↓
+draft ❓ pending ❓ approved ❓ published
+                ❓
+         changes_requested ❓ (user updates) ❓ pending
+                ❓
          denied
-                ↓
+                ❓
          archived
 ```
 
@@ -278,6 +278,7 @@ draft → pending → approved → published
 - `GET /admin/mods` - List all mods (all statuses)
 - `POST /admin/mods/:modId/status` - Update mod status
 - `POST /admin/mods/:modId/comments` - Add review comment
+- `DELETE /admin/mods/:modId` - Delete mod (admin only, bypasses author check)
 - `GET /admin/approvals` - List approved uploaders
 - `POST /admin/approvals/:userId` - Approve user for uploads
 - `DELETE /admin/approvals/:userId` - Revoke user upload permission

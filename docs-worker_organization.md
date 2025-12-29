@@ -1,6 +1,6 @@
 # Worker Organization Structure
 
-> **Per-worker code organization for Cloudflare Workers** 🏗️✨
+> **Per-worker code organization for Cloudflare Workers** ❓❓✨
 
 ---
 
@@ -10,7 +10,7 @@ All workers are now organized with clear per-worker structure, making it easy to
 
 ---
 
-## 🏗️ Worker Structure
+## ❓❓ Worker Structure
 
 ### Twitch API Worker (`serverless/twitch-api/`)
 

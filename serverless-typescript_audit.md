@@ -3,21 +3,21 @@
 ## ✅ Completed Conversions
 
 ### Shared Utilities
-- ✅ `shared/types.js` → `types.ts` (216 lines) - **GOOD SIZE**
-- ✅ `shared/enhanced-wrapper.js` → `enhanced-wrapper.ts` (223 lines) - **GOOD SIZE**
-- ✅ `shared/enhanced-router.js` → `enhanced-router.ts` (93 lines) - **GOOD SIZE**
+- ✅ `shared/types.js` ❓ `types.ts` (216 lines) - **GOOD SIZE**
+- ✅ `shared/enhanced-wrapper.js` ❓ `enhanced-wrapper.ts` (223 lines) - **GOOD SIZE**
+- ✅ `shared/enhanced-router.js` ❓ `enhanced-router.ts` (93 lines) - **GOOD SIZE**
 
 ### Worker Entry Points
-- ✅ `otp-auth-service/worker.js` → `worker.ts` (34 lines) - **GOOD SIZE**
-- ✅ `otp-auth-service/router.js` → `router.ts` (172 lines) - **GOOD SIZE**
-- ✅ `url-shortener/worker.js` → `worker.ts` (916 lines) - **⚠️ NEEDS SPLITTING**
-- ✅ `game-api/worker.js` → `worker.ts` (82 lines) - **GOOD SIZE**
-- ✅ `chat-signaling/worker.js` → `worker.ts` (41 lines) - **GOOD SIZE**
-- ✅ `worker.js` (twitch-api) → `worker.ts` (32 lines) - **GOOD SIZE**
+- ✅ `otp-auth-service/worker.js` ❓ `worker.ts` (34 lines) - **GOOD SIZE**
+- ✅ `otp-auth-service/router.js` ❓ `router.ts` (172 lines) - **GOOD SIZE**
+- ✅ `url-shortener/worker.js` ❓ `worker.ts` (916 lines) - **⚠️ NEEDS SPLITTING**
+- ✅ `game-api/worker.js` ❓ `worker.ts` (82 lines) - **GOOD SIZE**
+- ✅ `chat-signaling/worker.js` ❓ `worker.ts` (41 lines) - **GOOD SIZE**
+- ✅ `worker.js` (twitch-api) ❓ `worker.ts` (32 lines) - **GOOD SIZE**
 
 ### Email Utilities
-- ✅ `utils/email.js` → `email.ts` (372 lines) - **SLIGHTLY LARGE** (acceptable)
-- ✅ `handlers/email.js` → `email.ts` (122 lines) - **GOOD SIZE**
+- ✅ `utils/email.js` ❓ `email.ts` (372 lines) - **SLIGHTLY LARGE** (acceptable)
+- ✅ `handlers/email.js` ❓ `email.ts` (122 lines) - **GOOD SIZE**
 
 ## 🔴 Critical Issues - Files Exceeding 300 Lines
 

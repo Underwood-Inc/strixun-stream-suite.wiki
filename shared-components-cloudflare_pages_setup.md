@@ -13,19 +13,19 @@ This guide covers setting up Cloudflare Pages to serve Storybook at `design.idli
 
 ### Step 1: Create Cloudflare API Token
 
-1. Go to **Cloudflare Dashboard** → **My Profile** → **API Tokens**
+1. Go to **Cloudflare Dashboard** ❓ **My Profile** ❓ **API Tokens**
 2. Click **Create Token**
 3. Use **Edit Cloudflare Workers** template OR create custom token with:
    - **Permissions:**
-     - `Account` → `Cloudflare Pages` → `Edit`
-     - `Zone` → `Zone` → `Read` (for DNS management)
+     - `Account` ❓ `Cloudflare Pages` ❓ `Edit`
+     - `Zone` ❓ `Zone` ❓ `Read` (for DNS management)
    - **Account Resources:** Select your account
    - **Zone Resources:** Include `idling.app`
 4. Copy the token and add to GitHub Secrets as `CF_API_TOKEN`
 
 ### Step 2: Get Your Account ID
 
-1. Go to **Cloudflare Dashboard** → Right sidebar
+1. Go to **Cloudflare Dashboard** ❓ Right sidebar
 2. Copy your **Account ID**
 3. Add to GitHub Secrets as `CF_ACCOUNT_ID`
 
@@ -35,7 +35,7 @@ The first time the workflow runs, it will automatically create a Cloudflare Page
 
 **OR** you can create it manually:
 
-1. Go to **Cloudflare Dashboard** → **Workers & Pages** → **Pages**
+1. Go to **Cloudflare Dashboard** ❓ **Workers & Pages** ❓ **Pages**
 2. Click **Create a project**
 3. Choose **Direct Upload**
 4. Project name: `storybook`
@@ -45,19 +45,19 @@ The first time the workflow runs, it will automatically create a Cloudflare Page
 
 After the first deployment:
 
-1. Go to **Cloudflare Dashboard** → **Workers & Pages** → **Pages** → **storybook**
+1. Go to **Cloudflare Dashboard** ❓ **Workers & Pages** ❓ **Pages** ❓ **storybook**
 2. Go to **Custom domains** tab
 3. Click **Set up a custom domain**
 4. Enter: `design.idling.app`
 5. Click **Continue**
 6. Cloudflare will automatically:
-   - Create DNS CNAME record: `design` → `storybook.pages.dev`
+   - Create DNS CNAME record: `design` ❓ `storybook.pages.dev`
    - Configure SSL certificate
    - Set up routing
 
 ### Step 5: Verify DNS Configuration
 
-1. Go to **Cloudflare Dashboard** → **DNS** → **Records**
+1. Go to **Cloudflare Dashboard** ❓ **DNS** ❓ **Records**
 2. Verify there's a CNAME record:
    - **Name:** `design`
    - **Target:** `storybook.pages.dev` (or similar Cloudflare Pages hostname)
@@ -67,7 +67,7 @@ After the first deployment:
 
 ### Step 6: SSL/TLS Settings
 
-1. Go to **Cloudflare Dashboard** → **SSL/TLS**
+1. Go to **Cloudflare Dashboard** ❓ **SSL/TLS**
 2. Ensure **SSL/TLS encryption mode** is set to **Full** or **Full (strict)**
 3. Cloudflare Pages automatically provisions SSL certificates - no manual action needed
 
@@ -99,7 +99,7 @@ After first deployment:
 
 ### SSL Certificate Issues
 
-1. Go to **SSL/TLS** → **Edge Certificates**
+1. Go to **SSL/TLS** ❓ **Edge Certificates**
 2. Check certificate status for `design.idling.app`
 3. If pending, wait 5-10 minutes for auto-provisioning
 
@@ -141,5 +141,5 @@ pnpm exec wrangler pages deploy storybook-static --project-name=storybook --bran
 - ✅ Configure custom domain in Pages dashboard (first time only)
 - ✅ Push code to trigger deployment
 
-That's it! 🎉
+That's it! ❓
 

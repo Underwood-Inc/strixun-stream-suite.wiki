@@ -1,4 +1,4 @@
-# 🎙️ VOIP Architecture Design
+# ❓❓ VOIP Architecture Design
 
 **Status:** Post-MVP Feature  
 **Design Date:** December 2024

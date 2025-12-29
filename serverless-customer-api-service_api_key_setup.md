@@ -19,7 +19,7 @@ If you want the GitHub workflow to automatically set `SERVICE_API_KEY` during de
 ### Step 1: Add to GitHub Repository Secrets
 
 1. Go to your GitHub repository
-2. Navigate to: **Settings** → **Secrets and variables** → **Actions**
+2. Navigate to: **Settings** ❓ **Secrets and variables** ❓ **Actions**
 3. Click **"New repository secret"**
 4. **Name:** `SERVICE_API_KEY`
 5. **Value:** The same secure random string you used when setting it manually

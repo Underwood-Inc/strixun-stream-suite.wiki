@@ -289,7 +289,7 @@ const response = await api.post('/cloud-save/save', { configs });
 ✅ **All phases complete**
 ✅ **All features implemented**
 ✅ **Ready for use**
-⏳ **Tests pending** (optional, can be added incrementally)
+❓ **Tests pending** (optional, can be added incrementally)
 
 ---
 

@@ -60,7 +60,7 @@
    - **Implementation**: `handlers/auth/jwt-creation.ts` updated to store IP in session data
 
 2. ✅ **IP-to-Session Index** - **COMPLETE**
-   - ✅ Create mapping: `ip_session_{ipHash}` → `{ userId, customerId, sessionKey, expiresAt }`
+   - ✅ Create mapping: `ip_session_{ipHash}` ❓ `{ userId, customerId, sessionKey, expiresAt }`
    - ✅ Support multiple sessions per IP (different users on same IP)
    - ✅ Clean up expired mappings automatically
    - **Implementation**: `services/ip-session-index.ts` with full CRUD operations
@@ -214,12 +214,12 @@
 ## 📊 Storage Impact
 
 ### Current Storage
-- Session: `cust_{customerId}_session_{userId}` → Session data (~200 bytes)
+- Session: `cust_{customerId}_session_{userId}` ❓ Session data (~200 bytes)
 - Per session: 1 KV entry
 
 ### Additional Storage (After Implementation)
-- Session: `cust_{customerId}_session_{userId}` → Session data + IP (~250 bytes)
-- IP Index: `ip_session_{hashIP}` → Array of sessions (~100 bytes per session)
+- Session: `cust_{customerId}_session_{userId}` ❓ Session data + IP (~250 bytes)
+- IP Index: `ip_session_{hashIP}` ❓ Array of sessions (~100 bytes per session)
 - Per session: 2 KV entries (session + IP index entry)
 
 ### Storage Overhead

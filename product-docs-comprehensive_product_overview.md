@@ -262,7 +262,7 @@ graph TB
 | localStorage Backup | Synchronous backup storage | ✅ Implemented |
 | Recovery Snapshot | Emergency recovery (60s debounce) | ✅ Implemented |
 | Memory Cache | In-memory cache for fast reads | ✅ Implemented |
-| Multi-Layer Fallback | IndexedDB → localStorage → Recovery | ✅ Implemented |
+| Multi-Layer Fallback | IndexedDB ❓ localStorage ❓ Recovery | ✅ Implemented |
 | Automatic Sync | localStorage synced on IndexedDB write | ✅ Implemented |
 | Storage Status | Real-time storage health indicators | ✅ Implemented |
 
@@ -283,7 +283,7 @@ graph TB
 
 | Feature | Description | Status |
 |---------|-------------|--------|
-| Email OTP | 6-digit numeric code via email | ✅ Implemented |
+| Email OTP | 9-digit numeric code via email | ✅ Implemented |
 | Passwordless Login | No passwords required | ✅ Implemented |
 | JWT Tokens | 30-day expiration tokens | ✅ Implemented |
 | Token Refresh | Automatic token refresh | ✅ Implemented |
@@ -297,7 +297,7 @@ graph TB
 | Twitch Account Attachment | OAuth-based Twitch linking | ✅ Implemented |
 
 **Business Rules:**
-- OTP codes: 6 digits, cryptographically random
+- OTP codes: 9 digits, cryptographically random
 - OTP expiration: 10 minutes
 - OTP attempts: Maximum 5 attempts
 - Rate limit: 3 OTP requests per email per hour
@@ -472,7 +472,7 @@ graph TB
 
 | Rule | Description | Enforcement |
 |------|-------------|-------------|
-| OTP Format | 6 digits, numeric only | Generation logic |
+| OTP Format | 9 digits, numeric only | Generation logic |
 | OTP Expiration | 10 minutes | KV TTL |
 | OTP Attempts | Maximum 5 attempts | Counter tracking |
 | Rate Limiting | 3 requests per email per hour | KV counter |
@@ -540,19 +540,19 @@ graph TB
 | Cloud Storage | Save/load, conflict resolution | P0 |
 | Twitch API | Token refresh, clip fetching | P1 |
 | Chat Signaling | Room creation, message delivery | P1 |
-| Authentication Flow | OTP request → verify → JWT | P0 |
+| Authentication Flow | OTP request ❓ verify ❓ JWT | P0 |
 
 ### E2E Tests Required
 
 | Scenario | Test Coverage | Priority |
 |----------|---------------|----------|
-| Source Animation | Toggle visibility → animation plays | P0 |
-| Source Swap | Execute swap → sources swap positions | P0 |
-| Layout Application | Apply layout → all sources animate | P0 |
-| Text Cycling | Start cycler → text cycles with transitions | P0 |
-| Cloud Save/Load | Save to cloud → load on another device | P0 |
-| Authentication | Request OTP → verify → access protected resource | P0 |
-| Chat | Create room → send message → receive message | P1 |
+| Source Animation | Toggle visibility ❓ animation plays | P0 |
+| Source Swap | Execute swap ❓ sources swap positions | P0 |
+| Layout Application | Apply layout ❓ all sources animate | P0 |
+| Text Cycling | Start cycler ❓ text cycles with transitions | P0 |
+| Cloud Save/Load | Save to cloud ❓ load on another device | P0 |
+| Authentication | Request OTP ❓ verify ❓ access protected resource | P0 |
+| Chat | Create room ❓ send message ❓ receive message | P1 |
 
 ---
 

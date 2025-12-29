@@ -121,7 +121,7 @@ The `Chart.svelte` component automatically:
 
 ## 📈 Data Transformations
 
-### Daily Breakdown → Line Chart
+### Daily Breakdown ❓ Line Chart
 
 **Input** (from API):
 ```typescript
@@ -144,7 +144,7 @@ The `Chart.svelte` component automatically:
 ]
 ```
 
-### Error Categories → Pie Chart
+### Error Categories ❓ Pie Chart
 
 **Input**:
 ```typescript

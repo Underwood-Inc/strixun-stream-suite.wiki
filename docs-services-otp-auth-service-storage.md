@@ -62,7 +62,7 @@ All keys use customer isolation via `getCustomerKey(customerId, key)` function.
 
 **TTL:** 31536000 seconds (1 year) ⚠️ **ISSUE: User data expires after 1 year of inactivity**
 
-**Location:** `services/customer.ts` → `getCustomerKey()`
+**Location:** `services/customer.ts` ❓ `getCustomerKey()`
 
 ---
 

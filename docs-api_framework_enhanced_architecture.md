@@ -127,7 +127,7 @@ This document proposes an enhanced architecture for the existing API framework (
 │              Application Layer (Services)               │
 │  OTP Auth | URL Shortener | Chat Signaling | Notes     │
 └─────────────────────────────────────────────────────────┘
-                          ↓
+                          ❓
 ┌─────────────────────────────────────────────────────────┐
 │            Enhanced API Framework Layer                 │
 │  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐ │
@@ -139,12 +139,12 @@ This document proposes an enhanced architecture for the existing API framework (
 │  │  Integration │  │   System     │  │    System    │ │
 │  └──────────────┘  └──────────────┘  └──────────────┘ │
 └─────────────────────────────────────────────────────────┘
-                          ↓
+                          ❓
 ┌─────────────────────────────────────────────────────────┐
 │            Existing Framework Core                      │
 │  Middleware Pipeline | Cache | Retry | Circuit Breaker │
 └─────────────────────────────────────────────────────────┘
-                          ↓
+                          ❓
 ┌─────────────────────────────────────────────────────────┐
 │         Platform Abstraction Layer                      │
 │  PRIMARY: Cloudflare Workers (serverless edge)          │
@@ -339,12 +339,12 @@ const config: ResponseBuilderConfig = {
 // Request: GET /api/customers/me
 // Response type: RootResponseConfig & CustomerResponse
 // Response value: { id: string, customerId: string, name: string }
-//                 ↑ Root fields automatically included
+//                 ❓ Root fields automatically included
 
 // Request: GET /api/customers/me?exclude=name&include=analytics
 // Response type: RootResponseConfig & CustomerResponse
 // Response value: { id: string, customerId: string, analytics: Analytics }
-//                 ↑ Root fields always included, name excluded, analytics computed
+//                 ❓ Root fields always included, name excluded, analytics computed
 ```
 
 **Type Utility for Automatic Merging**:

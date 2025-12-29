@@ -12,11 +12,11 @@ The configuration system uses a **4-tier priority fallback**:
 
 ```
 1. Manual Override (localStorage)
-   ↓
+   ❓
 2. Auto-Injected Config (deployment)
-   ↓
+   ❓
 3. Auto-Detection (pattern matching)
-   ↓
+   ❓
 4. Null (user configuration required)
 ```
 
@@ -102,7 +102,7 @@ Worker Auto-Detected: https://strixun-twitch-api.username.workers.dev
 
 **Steps:**
 1. Open control panel
-2. Go to **Setup** tab → **Twitch API Settings**
+2. Go to **Setup** tab ❓ **Twitch API Settings**
 3. Enter your Worker URL in **API Server URL** field
 4. Click **Save Twitch Settings**
 5. ✅ Manual override applied
@@ -147,7 +147,7 @@ Worker Info: { status: 'healthy', ... }
 ### Manual Testing
 
 Test the API URL in the Setup tab:
-1. Go to **Setup** → **Twitch API Settings**
+1. Go to **Setup** ❓ **Twitch API Settings**
 2. Click **Test API Connection**
 3. Verify status message
 
@@ -160,7 +160,7 @@ localStorage.setItem('debug_config', 'true');
 location.reload();
 ```
 
-## 🛠️ Troubleshooting
+## ❓❓ Troubleshooting
 
 ### ⚠️ "No API server configured"
 
@@ -259,7 +259,7 @@ stateDiagram-v2
     Error --> [*]
 ```
 
-## 🎓 Examples
+## ❓ Examples
 
 ### Example 1: Zero-Config GitHub Pages Deployment
 
@@ -348,14 +348,14 @@ If you have existing configs with per-config `apiServer` fields:
 - [Control Panel Documentation](readme)
 - [Architecture Overview](architecture)
 
-## 🤝 Contributing
+## ❓ Contributing
 
 To improve the auto-configuration system:
 
-1. **Update detection logic** - `config.js` → `getWorkerApiUrl()`
+1. **Update detection logic** - `config.js` ❓ `getWorkerApiUrl()`
 2. **Add new injection values** - `.github/workflows/deploy-pages.yml`
-3. **Enhance validation** - `config.js` → `testWorkerApi()`
-4. **Test thoroughly** - Local dev → GitHub Pages → Custom domains
+3. **Enhance validation** - `config.js` ❓ `testWorkerApi()`
+4. **Test thoroughly** - Local dev ❓ GitHub Pages ❓ Custom domains
 
 ---
 

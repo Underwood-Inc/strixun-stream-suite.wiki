@@ -23,13 +23,13 @@ Streaming is hard work. Between managing your scenes, switching between layouts,
 
 ---
 
-## 🎬 How It Works (The Big Picture)
+## ❓ How It Works (The Big Picture)
 
 Imagine you're a streamer setting up for a broadcast. Here's how Strixun Stream Suite fits into your workflow:
 
 ```mermaid
 flowchart TB
-    subgraph Setup["🎬 Pre-Stream Setup"]
+    subgraph Setup["❓ Pre-Stream Setup"]
         A[Open OBS Studio]
         B[Load Strixun Stream Suite]
         C[Configure Your Scenes]
@@ -45,7 +45,7 @@ flowchart TB
         J[Swap Source Positions]
     end
     
-    subgraph Backup["☁️ Cloud Backup"]
+    subgraph Backup["❓❓ Cloud Backup"]
         K[Auto-Save Configurations]
         L[Sync Across Devices]
         M[Restore if Needed]
@@ -64,7 +64,7 @@ flowchart TB
 
 ## 🎨 Key Features Explained
 
-### 1. Source Animations 🎭
+### 1. Source Animations ❓
 
 **What it does:** Makes your sources (images, videos, text) animate smoothly when they appear or disappear.
 
@@ -86,7 +86,7 @@ sequenceDiagram
     Source-->>You: Smooth, Professional Transition
 ```
 
-### 2. Layout Presets 📐
+### 2. Layout Presets ❓
 
 **What it does:** Saves the exact position and size of all your sources, so you can switch between different layouts instantly.
 
@@ -129,7 +129,7 @@ stateDiagram-v2
 
 **Example use case:** Your "Now Playing" text cycles through your social media links every 10 seconds with a typewriter effect.
 
-### 5. Twitch Clips Player 🎬
+### 5. Twitch Clips Player ❓
 
 **What it does:** Automatically plays your best Twitch clips during breaks (BRB screens, starting soon, etc.).
 
@@ -137,7 +137,7 @@ stateDiagram-v2
 
 **Example use case:** During your "Starting Soon" screen, your top 20 clips play automatically in a shuffled order.
 
-### 6. Cloud Storage ☁️
+### 6. Cloud Storage ❓❓
 
 **What it does:** Backs up all your configurations to the cloud, so you can access them from any device.
 
@@ -155,7 +155,7 @@ flowchart LR
         A[Your Configurations]
     end
     
-    subgraph Cloud["☁️ Cloud Storage"]
+    subgraph Cloud["❓❓ Cloud Storage"]
         B[(Backup Storage)]
     end
     
@@ -171,7 +171,7 @@ flowchart LR
 
 ---
 
-## 🏗️ System Architecture (Simplified)
+## ❓❓ System Architecture (Simplified)
 
 Here's how all the pieces fit together:
 
@@ -217,7 +217,7 @@ flowchart TB
 
 ---
 
-## 💼 Business Value
+## ❓ Business Value
 
 ### For Individual Streamers
 
@@ -304,7 +304,7 @@ For detailed installation instructions, see the [Installation Guide](../README.m
 
 ---
 
-## 📞 Support & Resources
+## ❓ Support & Resources
 
 - **Documentation:** All technical details are in the [Technical Documentation](docs-technical_architecture)
 - **GitHub Issues:** Report bugs or request features
@@ -312,7 +312,7 @@ For detailed installation instructions, see the [Installation Guide](../README.m
 
 ---
 
-## 🎓 Next Steps
+## ❓ Next Steps
 
 Now that you understand what Strixun Stream Suite does, you might want to:
 

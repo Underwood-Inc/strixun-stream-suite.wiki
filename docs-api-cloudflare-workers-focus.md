@@ -112,9 +112,9 @@
 - ✅ Auth middleware
 
 ### What Needs Adaptation
-- ⚠️ IndexedDB cache → **Will use KV instead**
-- ⚠️ Browser event listeners → **Will use Workers events**
-- ⚠️ `window` object checks → **Will use platform detection**
+- ⚠️ IndexedDB cache ❓ **Will use KV instead**
+- ⚠️ Browser event listeners ❓ **Will use Workers events**
+- ⚠️ `window` object checks ❓ **Will use platform detection**
 
 ### What We're Adding
 - ✅ KV-based caching adapter

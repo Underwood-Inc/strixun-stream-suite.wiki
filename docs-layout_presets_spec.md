@@ -52,7 +52,7 @@ The Layout Presets System allows streamers to:
 
 ### Transform Data Available
 
-**From Lua (`source_swap.lua` → `capture_transform()`):**
+**From Lua (`source_swap.lua` ❓ `capture_transform()`):**
 
 ```lua
 {
@@ -145,7 +145,7 @@ The system uses a **hybrid architecture**:
 │  ┌────────────────────────────────────┐                         │
 │  │ For each source:                   │                         │
 │  │   • GetSceneItemTransform()        │                         │
-│  │   • GetSceneItemEnabled() → visible│                         │
+│  │   • GetSceneItemEnabled() ❓ visible│                         │
 │  │   • Record all transform data      │                         │
 │  └────────┬───────────────────────────┘                         │
 │           ▼                                                     │
@@ -181,7 +181,7 @@ The system uses a **hybrid architecture**:
 │  ┌────────────────────────────────────────────┐                 │
 │  │ GATHER CURRENT STATE                       │                 │
 │  │                                            │                 │
-│  │ GetSceneItemList() → for each source:      │                 │
+│  │ GetSceneItemList() ❓ for each source:      │                 │
 │  │   • GetSceneItemTransform() = currentState │                 │
 │  │   • Compare with preset sources            │                 │
 │  └────────┬───────────────────────────────────┘                 │
@@ -190,13 +190,13 @@ The system uses a **hybrid architecture**:
 │  │ CATEGORIZE SOURCES                                         │ │
 │  │                                                            │ │
 │  │ • inBoth[]: Sources in BOTH current scene AND preset       │ │
-│  │   → Will be animated                                       │ │
+│  │   ❓ Will be animated                                       │ │
 │  │                                                            │ │
 │  │ • inPresetOnly[]: Sources in preset but NOT in scene       │ │
-│  │   → Log warning, skip                                      │ │
+│  │   ❓ Log warning, skip                                      │ │
 │  │                                                            │ │
 │  │ • inSceneOnly[]: Sources in scene but NOT in preset        │ │
-│  │   → Leave untouched                                        │ │
+│  │   ❓ Leave untouched                                        │ │
 │  └────────┬───────────────────────────────────────────────────┘ │
 │           ▼                                                     │
 │  ┌────────────────────────────────────────────┐                 │
@@ -417,31 +417,31 @@ async function updateLayout(name, updates) { ... }
 
 ```
 ┌────────────────────────────────────────────────────────────┐
-│ 📐 LAYOUTS                                                 │
+│ ❓ LAYOUTS                                                 │
 ├────────────────────────────────────────────────────────────┤
 │                                                            │
 │ ┌────────────────────────────────────────────────────────┐ │
-│ │ 💾 Save Current Layout                                 │ │
+│ │ ❓ Save Current Layout                                 │ │
 │ ├────────────────────────────────────────────────────────┤ │
 │ │ Name: [_______________________]                        │ │
 │ │                                                        │ │
-│ │ [📸 Capture Current Layout]                            │ │
+│ │ [❓ Capture Current Layout]                            │ │
 │ └────────────────────────────────────────────────────────┘ │
 │                                                            │
 │ ┌────────────────────────────────────────────────────────┐ │
-│ │ 📂 Saved Layouts (Scene: Gaming Scene)                 │ │
+│ │ ❓ Saved Layouts (Scene: Gaming Scene)                 │ │
 │ ├────────────────────────────────────────────────────────┤ │
 │ │                                                        │ │
 │ │ ┌──────────────────────────────────────────────────┐   │ │
-│ │ │ 🎮 Full Gameplay                                 │   │ │
+│ │ │ ❓ Full Gameplay                                 │   │ │
 │ │ │ 5 sources • Saved 2 hours ago                    │   │ │
-│ │ │ [▶️ Apply] [✏️ Edit] [🗑️ Delete]                 │   │ │
+│ │ │ [▶❓ Apply] [❓❓ Edit] [🗑️ Delete]                 │   │ │
 │ │ └──────────────────────────────────────────────────┘   │ │
 │ │                                                        │ │
 │ │ ┌──────────────────────────────────────────────────┐   │ │
 │ │ │ 💬 Just Chatting                                 │   │ │
 │ │ │ 5 sources • Saved yesterday                      │   │ │
-│ │ │ [▶️ Apply] [✏️ Edit] [🗑️ Delete]                 │   │ │
+│ │ │ [▶❓ Apply] [❓❓ Edit] [🗑️ Delete]                 │   │ │
 │ │ └──────────────────────────────────────────────────┘   │ │
 │ │                                                        │ │
 │ └────────────────────────────────────────────────────────┘ │
@@ -452,9 +452,9 @@ async function updateLayout(name, updates) { ... }
 │ │ Duration: [500] ms    Easing: [Ease Out ▼]             │ │
 │ │ Stagger:  [0] ms      Style:  [Slide ▼]                │ │
 │ │                                                        │ │
-│ │ ☑️ Apply visibility changes                            │ │
-│ │ ☑️ Warn on missing sources                             │ │
-│ │ ☑️ Ignore new sources (not in preset)                  │ │
+│ │ ❓❓ Apply visibility changes                            │ │
+│ │ ❓❓ Warn on missing sources                             │ │
+│ │ ❓❓ Ignore new sources (not in preset)                  │ │
 │ └────────────────────────────────────────────────────────┘ │
 │                                                            │
 └────────────────────────────────────────────────────────────┘

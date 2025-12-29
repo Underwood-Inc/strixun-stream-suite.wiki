@@ -113,7 +113,7 @@ wrangler secret put SERVICE_ENCRYPTION_KEY
 
 ---
 
-## 🚨 Security Checklist
+## ❓ Security Checklist
 
 - [x] Removed runtime key injection
 - [x] Using build-time injection only

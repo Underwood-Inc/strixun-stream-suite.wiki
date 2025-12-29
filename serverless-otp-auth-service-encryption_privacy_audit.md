@@ -1,4 +1,4 @@
-# Encryption & Privacy System - Comprehensive Audit 🔒⚓
+# Encryption & Privacy System - Comprehensive Audit 🔒❓
 
 > **Fresh audit of encryption architecture, privacy features, and what's needed for userId (email) double-encryption**
 
@@ -144,13 +144,13 @@ Handler Response:
     stage2: {...}             // Request key
   }
 }
-    ↓
+    ❓
 Router encrypts entire response with requester's JWT
-    ↓
+    ❓
 Client receives encrypted blob
-    ↓
-Client decrypts router encryption → gets double-encrypted userId
-    ↓
+    ❓
+Client decrypts router encryption ❓ gets double-encrypted userId
+    ❓
 To decrypt userId: Need owner's JWT + approved request key
 ```
 
@@ -309,16 +309,16 @@ Handler Response:
     stage2: {...}             // Request key
   }
 }
-    ↓
+    ❓
 Router encrypts ENTIRE response with requester's JWT
-    ↓
+    ❓
 Client receives:
 {
   version: 3,
   encrypted: true,
   data: "<encrypted_base64>"  // Contains id, customerId, and double-encrypted userId
 }
-    ↓
+    ❓
 Client decrypts router encryption:
 {
   id: "req_123...",           // ✅ Available (single-encrypted)
@@ -329,7 +329,7 @@ Client decrypts router encryption:
     stage2: {...}
   }
 }
-    ↓
+    ❓
 To decrypt userId:
 1. Get approved request (has request key encrypted with requester's JWT)
 2. Decrypt request key with requester's JWT
@@ -355,7 +355,7 @@ To decrypt userId:
    - Update handlers to use response builder
    - Handle owner's JWT retrieval
 
-### Phase 2: Request System (HIGH) 🟠
+### Phase 2: Request System (HIGH) ❓
 3. **Sensitive Data Request System**
    - Request data structure
    - Request storage

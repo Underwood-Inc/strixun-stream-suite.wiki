@@ -17,7 +17,7 @@
 3. **Test the endpoints:**
    - **Landing Page**: `http://localhost:8787/`
    - **OpenAPI Spec**: `http://localhost:8787/openapi.json`
-   - **Swagger UI**: Open landing page → Scroll to "API Endpoints" → Expand accordion → Swagger UI loads below
+   - **Swagger UI**: Open landing page ❓ Scroll to "API Endpoints" ❓ Expand accordion ❓ Swagger UI loads below
 
 ## What to Test
 

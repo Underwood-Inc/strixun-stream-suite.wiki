@@ -1,6 +1,6 @@
 # 🚀 Chat Client Setup Guide
 
-**Ahoy there!** 🧙‍♂️⚓ Here's how to set up and use yer new P2P chat client!
+**Ahoy there!** ❓‍❓❓❓ Here's how to set up and use yer new P2P chat client!
 
 ## 📋 Prerequisites
 
@@ -118,7 +118,7 @@ Note the worker URL from the deployment output (e.g., `https://strixun-chat-sign
 
 **IMPORTANT**: After deployment, you must activate the route in the Cloudflare Dashboard:
 
-1. Go to [Cloudflare Dashboard](https://dash.cloudflare.com) → **Workers & Pages** → **strixun-chat-signaling**
+1. Go to [Cloudflare Dashboard](https://dash.cloudflare.com) ❓ **Workers & Pages** ❓ **strixun-chat-signaling**
 2. Click the **Settings** tab
 3. Scroll to **Domains & Routes** section
 4. Find the `workers.dev` route (should show as "Inactive")
@@ -350,5 +350,5 @@ curl -H "Authorization: Bearer YOUR_TOKEN" \
 
 ---
 
-**Ye be ready to chat!** ⚓🧙‍♂️
+**Ye be ready to chat!** ❓❓‍❓❓
 

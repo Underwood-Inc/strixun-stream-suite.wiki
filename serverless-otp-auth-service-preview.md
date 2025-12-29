@@ -39,7 +39,7 @@ This will:
 
 ## What This Tests
 
-- ✅ Production build process (Vite → dist/ → dashboard-assets.js)
+- ✅ Production build process (Vite ❓ dist/ ❓ dashboard-assets.js)
 - ✅ Worker serving embedded dashboard files
 - ✅ SPA routing (all `/dashboard/*` routes serve index.html)
 - ✅ Asset serving (JS, CSS, images, fonts)

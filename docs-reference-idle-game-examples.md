@@ -1,10 +1,10 @@
 # Idle Game System - Examples
 
-> **Realistic examples of what players will see and experience** 🎮✨
+> **Realistic examples of what players will see and experience** ❓✨
 
 ---
 
-## 🎲 Generated Items (Path of Exile Style)
+## ❓ Generated Items (Path of Exile Style)
 
 ### Example 1: Rare Sword
 ```
@@ -153,7 +153,7 @@ Custom Textures: [Advanced Tier Required]
 ### Day 1 (No Streak)
 ```
 ┌─────────────────────────────────────────────┐
-│  🎁 Daily Loot Box - Day 1                  │
+│  ❓ Daily Loot Box - Day 1                  │
 │  Streak: None (0 days)                      │
 ├─────────────────────────────────────────────┤
 │  You received:                              │
@@ -169,7 +169,7 @@ Custom Textures: [Advanced Tier Required]
 ### Day 7 (Dedicated Streak)
 ```
 ┌─────────────────────────────────────────────┐
-│  🎁 Daily Loot Box - Day 7                  │
+│  ❓ Daily Loot Box - Day 7                  │
 │  Streak: Dedicated (7 days) • +10% Bonus    │
 ├─────────────────────────────────────────────┤
 │  You received:                              │
@@ -187,14 +187,14 @@ Custom Textures: [Advanced Tier Required]
 ```
 ┌─────────────────────────────────────────────┐
 │  ╔═══════════════════════════════════════╗ │
-│  ║  🎁 Daily Loot Box - Day 35            ║ │
+│  ║  ❓ Daily Loot Box - Day 35            ║ │
 │  ║  Streak: LEGENDARY (35 days) • 2x!     ║ │
 │  ╚═══════════════════════════════════════╝ │
 ├─────────────────────────────────────────────┤
 │  You received (DOUBLE REWARDS):            │
 │                                              │
 │  • 4,000 Gold (2x bonus)                    │
-│  • ⭐ Epic Equipment: Blessed Plate         │
+│  • ❓ Epic Equipment: Blessed Plate         │
 │  • 200 Experience (2x bonus)                │
 │  • 10x Rare Materials                       │
 │                                              │
@@ -208,7 +208,7 @@ Custom Textures: [Advanced Tier Required]
 
 ---
 
-## ⚒️ End-Game Crafting Examples
+## ❓❓ End-Game Crafting Examples
 
 ### Master Tier Crafting
 ```
@@ -264,7 +264,7 @@ Custom Textures: [Advanced Tier Required]
 
 ---
 
-## 🏰 Dungeon Examples
+## ❓ Dungeon Examples
 
 ### Dungeon Entry
 ```
@@ -303,7 +303,7 @@ Custom Textures: [Advanced Tier Required]
 │  Floor 5 - Boss Room                        │
 ├─────────────────────────────────────────────┤
 │  ╔═══════════════════════════════════════╗ │
-│  ║  🐉 SHADOW DRAGON                      ║ │
+│  ║  ❓ SHADOW DRAGON                      ║ │
 │  ║  [BOSS] • Level 65                     ║ │
 │  ╚═══════════════════════════════════════╝ │
 │                                              │
@@ -337,8 +337,8 @@ Custom Textures: [Advanced Tier Required]
 │  • 25,000 Gold (10k base x2.5)            │
 │                                              │
 │  Items:                                     │
-│  • ⭐ Shadow Dragon Scale [LEGENDARY]     │
-│  • ⭐ Void Blade of Shadows [EPIC]        │
+│  • ❓ Shadow Dragon Scale [LEGENDARY]     │
+│  • ❓ Void Blade of Shadows [EPIC]        │
 │  • Shadow Essence x15 [RARE]               │
 │  • Dark Crystal x8 [RARE]                  │
 │                                              │
@@ -407,7 +407,7 @@ Custom Textures: [Advanced Tier Required]
 │  Search: [________________]                │
 ├─────────────────────────────────────────────┤
 │  ┌────┐ ┌────┐ ┌────┐ ┌────┐ ┌────┐       │
-│  │ ⭐ │ │ ⭐ │ │ 🔵 │ │ 🔵 │ │ ⚪ │       │
+│  │ ❓ │ │ ❓ │ │ 🔵 │ │ 🔵 │ │ ⚪ │       │
 │  │Epic│ │Epic│ │Rare│ │Rare│ │Comm│       │
 │  └────┘ └────┘ └────┘ └────┘ └────┘       │
 │                                              │
@@ -444,5 +444,5 @@ These examples show:
 - **End-game progression** via crafting and dungeons
 - **Passive income** through idle mechanics
 
-All systems work together to create a deep, engaging RPG experience! 🎮✨
+All systems work together to create a deep, engaging RPG experience! ❓✨
 

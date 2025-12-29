@@ -238,7 +238,7 @@ async function handleRequest(): Promise<APIResponse<CustomerResponse>> {
 - Refactoring is safe
 
 ### 4. Refactoring Safety
-- Change root config → all types update automatically
+- Change root config ❓ all types update automatically
 - TypeScript errors show what needs updating
 - No runtime surprises
 

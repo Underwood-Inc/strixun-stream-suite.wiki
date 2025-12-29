@@ -66,8 +66,8 @@ Let me verify each point of your understanding against the actual implementation
 - **Default Behavior:** Email is **private by default** (double-encrypted) ✅
 - **User Control:** Users can set `emailVisibility: 'public'` to make it single-encrypted
 - **Current Implementation:**
-  - `emailVisibility: 'private'` → Double-encrypted (default)
-  - `emailVisibility: 'public'` → Single-encrypted (router-level only)
+  - `emailVisibility: 'private'` ❓ Double-encrypted (default)
+  - `emailVisibility: 'public'` ❓ Single-encrypted (router-level only)
 
 **How It Works:**
 1. Check user preferences for `emailVisibility`

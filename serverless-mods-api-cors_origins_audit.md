@@ -57,7 +57,7 @@ This document lists **ALL** origins that should be included in the `ALLOWED_ORIG
 
 ---
 
-## 🏠 Development/Local Origins
+## ❓ Development/Local Origins
 
 10. **`http://localhost:5173`** ✅
     - Vite default development server (mods-hub frontend)
@@ -110,7 +110,7 @@ https://mods.idling.app,https://auth.idling.app,https://api.idling.app,https://c
 - `http://localhost:5173` - Local development (mods-hub Vite server)
 - `http://localhost:3001` - Local development (mods-hub React app port)
 
-### 🟠 HIGH (Should Include)
+### ❓ HIGH (Should Include)
 - `https://auth.idling.app` - Authentication service
 - `https://api.idling.app` - Main API worker
 - `https://customer.idling.app` - Customer API integration
@@ -196,14 +196,14 @@ https://*.idling.app,http://localhost:*
 | Origin | Priority | Production | Development | Notes |
 |--------|----------|-----------|-------------|-------|
 | `https://mods.idling.app` | 🔴 CRITICAL | ✅ | ✅ | Primary consumer (Mods Hub frontend) |
-| `https://auth.idling.app` | 🟠 HIGH | ✅ | ✅ | Authentication service |
-| `https://api.idling.app` | 🟠 HIGH | ✅ | ✅ | Main API worker |
-| `https://customer.idling.app` | 🟠 HIGH | ✅ | ✅ | Customer API |
-| `https://game.idling.app` | 🟠 HIGH | ✅ | ✅ | Game API |
+| `https://auth.idling.app` | ❓ HIGH | ✅ | ✅ | Authentication service |
+| `https://api.idling.app` | ❓ HIGH | ✅ | ✅ | Main API worker |
+| `https://customer.idling.app` | ❓ HIGH | ✅ | ✅ | Customer API |
+| `https://game.idling.app` | ❓ HIGH | ✅ | ✅ | Game API |
 | `https://s.idling.app` | 🟡 MEDIUM | ✅ | ✅ | URL shortener |
 | `https://chat.idling.app` | 🟡 MEDIUM | ✅ | ✅ | Chat signaling |
-| `https://idling.app` | 🟠 HIGH | ✅ | ✅ | Main website |
-| `https://www.idling.app` | 🟠 HIGH | ✅ | ✅ | WWW subdomain |
+| `https://idling.app` | ❓ HIGH | ✅ | ✅ | Main website |
+| `https://www.idling.app` | ❓ HIGH | ✅ | ✅ | WWW subdomain |
 | `http://localhost:5173` | 🔴 CRITICAL | ❌ | ✅ | Vite dev server (mods-hub) |
 | `http://localhost:3000` | 🟡 MEDIUM | ❌ | ✅ | Alternative dev |
 | `http://localhost:3001` | 🔴 CRITICAL | ❌ | ✅ | Mods Hub React app port |

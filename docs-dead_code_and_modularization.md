@@ -68,7 +68,7 @@
 
 **Extract to Modules**:
 
-1. **Twitch API** → `serverless/handlers/twitch.js` ✅ (created)
+1. **Twitch API** ❓ `serverless/handlers/twitch.js` ✅ (created)
    - `handleClips()`
    - `handleFollowing()`
    - `handleGame()`
@@ -77,35 +77,35 @@
    - `twitchApiRequest()`
    - `getUserId()`
 
-2. **Cloud Storage** → `serverless/handlers/cloud-storage.js`
+2. **Cloud Storage** ❓ `serverless/handlers/cloud-storage.js`
    - `handleCloudSave()`
    - `handleCloudLoad()`
    - `handleCloudList()`
    - `handleCloudDelete()`
    - `updateCloudSaveSlotList()`
 
-3. **Notes** → `serverless/handlers/notes.js`
+3. **Notes** ❓ `serverless/handlers/notes.js`
    - `handleNotesSave()`
    - `handleNotesLoad()`
    - `handleNotesList()`
    - `handleNotesDelete()`
 
-4. **OBS Credentials** → `serverless/handlers/obs.js`
+4. **OBS Credentials** ❓ `serverless/handlers/obs.js`
    - `handleOBSCredentialsSave()`
    - `handleOBSCredentialsLoad()`
    - `handleOBSCredentialsDelete()`
 
-5. **Scrollbar CDN** → `serverless/cdn/scrollbar.js`
+5. **Scrollbar CDN** ❓ `serverless/cdn/scrollbar.js`
    - Extract inline code strings to separate files
    - `handleScrollbar()`
    - `handleScrollbarCustomizer()`
    - `handleScrollbarCompensation()`
 
-6. **Auth Utilities** → `serverless/utils/auth.js`
+6. **Auth Utilities** ❓ `serverless/utils/auth.js`
    - `authenticateRequest()` (keep, used by other handlers)
    - Move JWT functions here if needed
 
-7. **Test Endpoints** → `serverless/handlers/test.js`
+7. **Test Endpoints** ❓ `serverless/handlers/test.js`
    - `handleTestEmail()`
 
 ### URL Shortener (`serverless/url-shortener/worker.js`)
@@ -115,7 +115,7 @@
 
 **Extract to Modules**:
 
-1. **Handlers** → `serverless/url-shortener/handlers/`
+1. **Handlers** ❓ `serverless/url-shortener/handlers/`
    - `handleCreateShortUrl()`
    - `handleGetUrlInfo()`
    - `handleListUrls()`
@@ -124,14 +124,14 @@
    - `handleHealth()`
    - `handleStandalonePage()`
 
-2. **Utils** → `serverless/url-shortener/utils/`
-   - `verifyJWT()` → use shared or OTP auth service
+2. **Utils** ❓ `serverless/url-shortener/utils/`
+   - `verifyJWT()` ❓ use shared or OTP auth service
    - `generateShortCode()`
    - `isValidUrl()`
    - `isValidShortCode()`
    - `getJWTSecret()`
 
-3. **Services** → `serverless/url-shortener/services/`
+3. **Services** ❓ `serverless/url-shortener/services/`
    - URL storage/retrieval logic
 
 ### Chat Signaling (`serverless/chat-signaling/worker.js`)
@@ -141,7 +141,7 @@
 
 **Extract to Modules**:
 
-1. **Handlers** → `serverless/chat-signaling/handlers/`
+1. **Handlers** ❓ `serverless/chat-signaling/handlers/`
    - `handleCreateRoom()`
    - `handleJoinRoom()`
    - `handleSendOffer()`
@@ -156,11 +156,11 @@
    - `handleInviteToPartyRoom()`
    - `handleHealth()`
 
-2. **Utils** → `serverless/chat-signaling/utils/`
-   - `hashEmail()` → use shared
-   - `verifyJWT()` → use shared or OTP auth service
+2. **Utils** ❓ `serverless/chat-signaling/utils/`
+   - `hashEmail()` ❓ use shared
+   - `verifyJWT()` ❓ use shared or OTP auth service
 
-3. **Services** → `serverless/chat-signaling/services/`
+3. **Services** ❓ `serverless/chat-signaling/services/`
    - Room management
    - Signaling logic
 
@@ -168,15 +168,15 @@
 
 1. ✅ Create shared CORS utility
 2. ✅ Extract Twitch handlers
-3. ⏳ Remove duplicate OTP auth from root worker
-4. ⏳ Extract Cloud Storage handlers
-5. ⏳ Extract Notes handlers
-6. ⏳ Extract OBS handlers
-7. ⏳ Extract Scrollbar CDN code
-8. ⏳ Modularize URL Shortener
-9. ⏳ Modularize Chat Signaling
-10. ⏳ Create shared auth utilities
-11. ⏳ Update all workers to use shared utilities
+3. ❓ Remove duplicate OTP auth from root worker
+4. ❓ Extract Cloud Storage handlers
+5. ❓ Extract Notes handlers
+6. ❓ Extract OBS handlers
+7. ❓ Extract Scrollbar CDN code
+8. ❓ Modularize URL Shortener
+9. ❓ Modularize Chat Signaling
+10. ❓ Create shared auth utilities
+11. ❓ Update all workers to use shared utilities
 
 ## Dead Code Removal Checklist
 

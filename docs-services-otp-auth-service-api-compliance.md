@@ -1,4 +1,4 @@
-# API Architecture Compliance - Root Config Fields 🔒⚓
+# API Architecture Compliance - Root Config Fields 🔒❓
 
 > **Ensuring all responses include `id` and `customerId` per enhanced API architecture, even when encrypted**
 
@@ -66,7 +66,7 @@ Handler Response:
     stage2: {...}             // Encrypted with request key
   }
 }
-    ↓
+    ❓
 Router Encrypts (entire object with user's JWT):
 {
   version: 3,
@@ -77,9 +77,9 @@ Router Encrypts (entire object with user's JWT):
   tokenHash: "...",
   data: "<encrypted_base64>"  // Contains id, customerId, name, and double-encrypted email
 }
-    ↓
+    ❓
 Client Receives Encrypted Blob
-    ↓
+    ❓
 Client Decrypts with JWT Token:
 {
   id: "req_123...",           // ✅ Available (single-encrypted)
@@ -91,7 +91,7 @@ Client Decrypts with JWT Token:
     stage2: {...}
   }
 }
-    ↓
+    ❓
 To Decrypt Email (if approved request exists):
 1. Decrypt request key with requester's JWT
 2. Decrypt Stage 2 with request key
@@ -195,10 +195,10 @@ For each handler, ensure:
 ## 🎯 Next Steps
 
 1. ✅ **DONE:** Updated `GET /admin/customers/me` to include `id` and `customerId`
-2. ⏳ **TODO:** Update `PUT /admin/customers/me` to include `id` and `customerId`
-3. ⏳ **TODO:** Update all other admin handlers
-4. ⏳ **TODO:** Document pattern for future handlers
-5. ⏳ **TODO:** Add validation to ensure root config fields are always present
+2. ❓ **TODO:** Update `PUT /admin/customers/me` to include `id` and `customerId`
+3. ❓ **TODO:** Update all other admin handlers
+4. ❓ **TODO:** Document pattern for future handlers
+5. ❓ **TODO:** Add validation to ensure root config fields are always present
 
 ---
 

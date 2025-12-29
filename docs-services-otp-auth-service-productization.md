@@ -1,6 +1,6 @@
-# 🏗️ OTP Auth Service Productization Guide
+# ❓❓ OTP Auth Service Productization Guide
 
-> **Making your OTP authentication service truly agnostic and productizable** 🧙‍♂️⚓
+> **Making your OTP authentication service truly agnostic and productizable** ❓‍❓❓❓
 
 This guide outlines everything you need to transform your current OTP auth implementation into a white-label, multi-tenant SaaS product that other developers can use for a fee.
 
@@ -9,9 +9,9 @@ This guide outlines everything you need to transform your current OTP auth imple
 ## 📊 Current State Analysis
 
 ### What You Have ✅
-- ✅ Working OTP authentication flow (request → verify → JWT)
+- ✅ Working OTP authentication flow (request ❓ verify ❓ JWT)
 - ✅ Rate limiting (3 requests/hour per email)
-- ✅ Secure OTP generation (6-digit, cryptographically random)
+- ✅ Secure OTP generation (9-digit, cryptographically random)
 - ✅ JWT token management (30-day expiration)
 - ✅ Session management with KV storage
 - ✅ Email delivery via Resend
@@ -34,7 +34,7 @@ This guide outlines everything you need to transform your current OTP auth imple
 
 ## 🎯 Core Requirements for Productization
 
-### 1. **Multi-Tenancy Architecture** 🏢
+### 1. **Multi-Tenancy Architecture** ❓
 
 **Problem**: Currently all users share the same KV namespace and storage keys.
 
@@ -127,7 +127,7 @@ customer_{customerId} = {
 
 ---
 
-### 2. **Usage Tracking & Billing** 💰
+### 2. **Usage Tracking & Billing** ❓
 
 #### 2.1 Usage Metrics
 
@@ -516,7 +516,7 @@ Guide new customers through:
 
 ---
 
-### 8. **Pricing Tiers & Plans** 💳
+### 8. **Pricing Tiers & Plans** ❓
 
 #### 8.1 Plan Structure
 
@@ -776,7 +776,7 @@ Provide ready-to-use code examples:
 
 ---
 
-### 11. **Infrastructure Requirements** 🏗️
+### 11. **Infrastructure Requirements** ❓❓
 
 #### 11.1 Separate Worker Deployment
 
@@ -939,7 +939,7 @@ async function handleRequestOTP(request, env) {
 
 ---
 
-## 💰 Pricing Recommendations
+## ❓ Pricing Recommendations
 
 ### Suggested Pricing Tiers
 
@@ -991,7 +991,7 @@ async function handleRequestOTP(request, env) {
 
 ---
 
-## 📞 Support & Resources
+## ❓ Support & Resources
 
 - **API Status Page**: Monitor service health
 - **Status Page**: https://status.otpauth.com
@@ -1001,5 +1001,5 @@ async function handleRequestOTP(request, env) {
 
 ---
 
-**Good luck, ye brave soul!** 🧙‍♂️⚓ May yer OTP service bring ye many customers and much gold! 💰✨
+**Good luck, ye brave soul!** ❓‍❓❓❓ May yer OTP service bring ye many customers and much gold! ❓✨
 

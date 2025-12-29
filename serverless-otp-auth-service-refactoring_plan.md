@@ -33,9 +33,9 @@ serverless/otp-auth-service/
 ## Progress
 - ✅ Utils modules created (cache, cors, crypto, email)
 - ✅ Core services created (customer, api-key, rate-limit)
-- ⏳ Handler modules (in progress)
-- ⏳ Router module (pending)
-- ⏳ Worker.js refactor (pending)
+- ❓ Handler modules (in progress)
+- ❓ Router module (pending)
+- ❓ Worker.js refactor (pending)
 
 ## Next Steps
 1. Create remaining service modules (analytics, webhooks, security)

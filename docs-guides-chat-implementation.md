@@ -1,6 +1,6 @@
 # 🚀 Chat Client Implementation Status
 
-**Well shiver me timbers!** 🧙‍♂️⚓ We've built the core infrastructure for yer P2P chat client!
+**Well shiver me timbers!** ❓‍❓❓❓ We've built the core infrastructure for yer P2P chat client!
 
 ## ✅ What's Been Implemented
 
@@ -189,5 +189,5 @@ await roomManager.leaveRoom();
 3. Test end-to-end flow
 4. Add polish and optimizations
 
-**Let's keep buildin'!** ⚓🧙‍♂️
+**Let's keep buildin'!** ❓❓‍❓❓
 

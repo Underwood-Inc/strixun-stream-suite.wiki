@@ -1,12 +1,12 @@
 # 📋 OTP Auth Service - User Stories & Work Items
 
-> **Detailed user stories for productizing the OTP authentication service** 🧙‍♂️⚓
+> **Detailed user stories for productizing the OTP authentication service** ❓‍❓❓❓
 
 This document contains all user stories organized by epic/phase for implementing a multi-tenant, white-label OTP authentication service.
 
 ---
 
-## 🏗️ Epic 1: Foundation & Multi-Tenancy
+## ❓❓ Epic 1: Foundation & Multi-Tenancy
 
 ### Story 1.1: Extract OTP Auth to Separate Worker
 **As a** developer  
@@ -317,7 +317,7 @@ This document contains all user stories organized by epic/phase for implementing
 **So that** I can personalize emails with user and app data
 
 **Acceptance Criteria:**
-- [ ] Support variable: `{{otp}}` - The 6-digit OTP code
+- [ ] Support variable: `{{otp}}` - The 9-digit OTP code
 - [ ] Support variable: `{{expiresIn}}` - Expiration time in minutes
 - [ ] Support variable: `{{appName}}` - Customer's app name (from config)
 - [ ] Support variable: `{{userEmail}}` - User's email address
@@ -424,7 +424,7 @@ This document contains all user stories organized by epic/phase for implementing
 
 ---
 
-## 💰 Epic 4: Usage Tracking & Billing
+## ❓ Epic 4: Usage Tracking & Billing
 
 ### Story 4.1: Implement Usage Tracking
 **As a** service administrator  
@@ -923,7 +923,7 @@ This document contains all user stories organized by epic/phase for implementing
 **Acceptance Criteria:**
 - [ ] Send verification email on signup
 - [ ] Include verification link: `https://otpauth.com/verify?token={token}`
-- [ ] Include verification code in email (6-digit code)
+- [ ] Include verification code in email (9-digit code)
 - [ ] Support both link and code verification
 - [ ] Create `POST /signup/verify` endpoint
 - [ ] Accept token or code
@@ -1279,7 +1279,7 @@ This document contains all user stories organized by epic/phase for implementing
 
 ---
 
-## 🏗️ Epic 10: Infrastructure & Performance
+## ❓❓ Epic 10: Infrastructure & Performance
 
 ### Story 10.1: Optimize KV Operations
 **As a** service administrator  
@@ -1413,5 +1413,5 @@ This document contains all user stories organized by epic/phase for implementing
 
 ---
 
-**Good luck with the productization, ye brave soul!** 🧙‍♂️⚓ May these stories guide ye to a successful launch! 💰✨
+**Good luck with the productization, ye brave soul!** ❓‍❓❓❓ May these stories guide ye to a successful launch! ❓✨
 

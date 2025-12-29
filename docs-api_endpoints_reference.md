@@ -1,6 +1,6 @@
 # Idle Game API Endpoints Reference
 
-> **Complete API reference for all idle game endpoints** 🔌✨
+> **Complete API reference for all idle game endpoints** ❓✨
 
 ---
 
@@ -49,7 +49,7 @@ Response: {
 
 ---
 
-## 🎁 Daily Loot Boxes
+## ❓ Daily Loot Boxes
 
 ### Get Loot Box Status
 ```
@@ -186,7 +186,7 @@ Response: {
 
 ---
 
-## ⚒️ End-Game Crafting
+## ❓❓ End-Game Crafting
 
 ### Start Crafting Session
 ```
@@ -274,7 +274,7 @@ Response: {
 
 ---
 
-## 🏰 Dungeons
+## ❓ Dungeons
 
 ### Start Dungeon Instance
 ```
@@ -376,7 +376,7 @@ Response: {
 
 ---
 
-## 🎒 Inventory
+## ❓ Inventory
 
 ### Get Inventory
 ```
@@ -553,7 +553,7 @@ Response: {
 
 ---
 
-## 🎲 Loot Generation
+## ❓ Loot Generation
 
 ### Generate Loot Item
 ```

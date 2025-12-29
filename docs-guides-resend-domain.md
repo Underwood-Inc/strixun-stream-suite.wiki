@@ -28,7 +28,7 @@ If you have a custom domain connected to GitHub Pages, you can verify it with Re
 ### Step 1: Check Your Current Setup
 
 **Do you have a custom domain?**
-- Check your GitHub repository: **Settings → Pages → Custom domain**
+- Check your GitHub repository: **Settings ❓ Pages ❓ Custom domain**
 - If you see a custom domain (e.g., `yourdomain.com`), you can verify it
 - If you only see `username.github.io`, skip to Scenario 2
 
@@ -76,7 +76,7 @@ Your domain's DNS is managed by your **domain registrar** (where you bought the 
    ```
    1. Go to Cloudflare Dashboard
    2. Select your domain
-   3. Go to "DNS" → "Records"
+   3. Go to "DNS" ❓ "Records"
    4. Click "Add record"
    5. Add each record Resend provided:
       - Type: TXT
@@ -181,10 +181,10 @@ const emailResponse = await fetch('https://api.resend.com/emails', {
 ### Check GitHub Pages Domain
 
 1. Go to your GitHub repository
-2. Click **Settings** → **Pages**
+2. Click **Settings** ❓ **Pages**
 3. Look at **"Custom domain"** field:
-   - **Has custom domain?** → Follow Scenario 1
-   - **Empty or shows github.io?** → Follow Scenario 2
+   - **Has custom domain?** ❓ Follow Scenario 1
+   - **Empty or shows github.io?** ❓ Follow Scenario 2
 
 ### Check Your Domain Registrar
 
@@ -197,9 +197,9 @@ const emailResponse = await fetch('https://api.resend.com/emails', {
    ```
 
 2. **Common scenarios:**
-   - **Cloudflare nameservers** → DNS managed in Cloudflare
-   - **Namecheap nameservers** → DNS managed in Namecheap
-   - **GoDaddy nameservers** → DNS managed in GoDaddy
+   - **Cloudflare nameservers** ❓ DNS managed in Cloudflare
+   - **Namecheap nameservers** ❓ DNS managed in Namecheap
+   - **GoDaddy nameservers** ❓ DNS managed in GoDaddy
 
 3. **Where to add DNS records:**
    - Wherever your nameservers point
@@ -213,13 +213,13 @@ const emailResponse = await fetch('https://api.resend.com/emails', {
 ```
 Do you have a custom domain?
 │
-├─ YES → Can you access DNS settings?
+├─ YES ❓ Can you access DNS settings?
 │   │
-│   ├─ YES → Add Resend DNS records → Verify domain ✅
+│   ├─ YES ❓ Add Resend DNS records ❓ Verify domain ✅
 │   │
-│   └─ NO → Contact domain registrar or use onboarding@resend.dev
+│   └─ NO ❓ Contact domain registrar or use onboarding@resend.dev
 │
-└─ NO → Use onboarding@resend.dev (no verification needed) ✅
+└─ NO ❓ Use onboarding@resend.dev (no verification needed) ✅
 ```
 
 ---

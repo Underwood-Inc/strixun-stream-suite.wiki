@@ -51,15 +51,15 @@ echo "VITE_AUTH_API_URL=https://auth.idling.app" >> serverless/url-shortener/app
 
 ```
 .
-├── .env                          ← CREATE THIS (root)
+├── .env                          ❓ CREATE THIS (root)
 ├── package.json
 ├── mods-hub/
-│   ├── .env                      ← CREATE THIS
+│   ├── .env                      ❓ CREATE THIS
 │   └── package.json
 └── serverless/
     └── url-shortener/
         └── app/
-            ├── .env              ← CREATE THIS
+            ├── .env              ❓ CREATE THIS
             └── package.json
 ```
 

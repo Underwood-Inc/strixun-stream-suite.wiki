@@ -37,10 +37,10 @@ await env.OTP_AUTH_KV.put(preferencesKey, JSON.stringify(preferences), {
 ## Impact
 
 ### What Happens:
-1. User creates account → Data stored with 1 year TTL
-2. User logs in → TTL resets to 1 year from login
-3. User doesn't log in for 1 year → **Data is automatically deleted**
-4. User tries to log in → Account doesn't exist, must create new account
+1. User creates account ❓ Data stored with 1 year TTL
+2. User logs in ❓ TTL resets to 1 year from login
+3. User doesn't log in for 1 year ❓ **Data is automatically deleted**
+4. User tries to log in ❓ Account doesn't exist, must create new account
 
 ### Data Lost:
 - User ID

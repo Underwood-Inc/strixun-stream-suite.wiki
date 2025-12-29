@@ -38,7 +38,7 @@ Our free-tier OTP Auth API gives you enterprise-grade passwordless authenticatio
 - ✅ GDPR compliant out of the box
 
 **Call to Action:**
-Stop building authentication. Start building your product. [Get Started Free →](#)
+Stop building authentication. Start building your product. [Get Started Free ❓](#)
 
 ---
 
@@ -76,7 +76,7 @@ Our OTP Auth API provides enterprise-grade security features at startup-friendly
 - ✅ IP allowlisting and CORS policies
 
 **Call to Action:**
-Upgrade your security without upgrading your budget. [Start Free →](#)
+Upgrade your security without upgrading your budget. [Start Free ❓](#)
 
 ---
 
@@ -114,7 +114,7 @@ Our OTP Auth API is built by developers, for developers. Simple REST endpoints, 
 - ✅ TypeScript types available
 
 **Call to Action:**
-Auth that works the first time. [View Documentation →](#)
+Auth that works the first time. [View Documentation ❓](#)
 
 ---
 
@@ -124,15 +124,15 @@ Auth that works the first time. [View Documentation →](#)
 
 **Variation 1:**
 > **Free Passwordless Auth API**  
-> Launch faster. Ship secure authentication in 10 minutes. No passwords, no servers, no headaches. Works with React, Svelte, Vue. [Get Started Free →](#)
+> Launch faster. Ship secure authentication in 10 minutes. No passwords, no servers, no headaches. Works with React, Svelte, Vue. [Get Started Free ❓](#)
 
 **Variation 2:**
 > **Enterprise Security, Startup Price**  
-> OTP authentication with JWT tokens, rate limiting, and audit logs. Multi-tenant ready. Free tier available. [Start Building →](#)
+> OTP authentication with JWT tokens, rate limiting, and audit logs. Multi-tenant ready. Free tier available. [Start Building ❓](#)
 
 **Variation 3:**
 > **Auth That Actually Works**  
-> Simple REST API. Clear docs. Working examples. No SDKs required. Integrate in 5 minutes. [View Docs →](#)
+> Simple REST API. Clear docs. Working examples. No SDKs required. Integrate in 5 minutes. [View Docs ❓](#)
 
 ### Medium Form (Landing Pages/Blog Posts)
 
@@ -160,7 +160,7 @@ Auth that works the first time. [View Documentation →](#)
 > Our free-tier OTP Auth API gives you enterprise-grade passwordless authentication in under 10 minutes. No infrastructure, no servers, no security headaches—just a simple REST API that works with any framework.
 
 **Proof Points:**
-- ✅ Cryptographically secure 6-digit OTP codes
+- ✅ Cryptographically secure 9-digit OTP codes
 - ✅ JWT tokens with 7-hour expiration
 - ✅ Rate limiting (3 requests/email/hour)
 - ✅ Multi-tenant customer isolation
@@ -170,7 +170,7 @@ Auth that works the first time. [View Documentation →](#)
 - ✅ Works with React, Svelte, Vue, Angular, or vanilla JS
 
 **Call to Action:**
-> Ready to ship faster? [Get started free →](#) No credit card required. Integrate in 10 minutes.
+> Ready to ship faster? [Get started free ❓](#) No credit card required. Integrate in 10 minutes.
 
 ---
 
@@ -240,7 +240,7 @@ Auth that works the first time. [View Documentation →](#)
 - **Time to First Integration:** How long until first API call
 - **Framework Usage:** Which frameworks are most popular
 - **Support Tickets:** Track common integration issues
-- **Upgrade Rate:** Free tier → paid tier conversion
+- **Upgrade Rate:** Free tier ❓ paid tier conversion
 - **Retention:** Active users after 30/60/90 days
 
 ---

@@ -24,7 +24,7 @@
 
 ## 💡 Proposal Options
 
-### **Option 1: Enhanced DiceBear Multi-Style System** ⭐ RECOMMENDED
+### **Option 1: Enhanced DiceBear Multi-Style System** ❓ RECOMMENDED
 
 **Concept**: Use DiceBear's collection with multiple styles, allowing players to choose their preferred aesthetic.
 
@@ -223,12 +223,12 @@ interface ModularCharacter {
 
 | Feature | Option 1 | Option 2 | Option 3 | Option 4 |
 |---------|----------|----------|----------|----------|
-| **Development Speed** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐ | ⭐⭐ |
-| **Customization Depth** | ⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
-| **Equipment Integration** | ⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| **Art Quality** | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐⭐⭐⭐ |
-| **Uniqueness** | ⭐⭐⭐ | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
-| **Maintenance** | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ | ⭐⭐ | ⭐⭐⭐ |
+| **Development Speed** | ❓❓❓❓❓ | ❓❓❓ | ❓❓ | ❓❓ |
+| **Customization Depth** | ❓❓ | ❓❓❓❓ | ❓❓❓❓❓ | ❓❓❓❓ |
+| **Equipment Integration** | ❓ | ❓❓❓❓ | ❓❓❓❓ | ❓❓❓❓❓ |
+| **Art Quality** | ❓❓❓ | ❓❓❓ | ❓❓❓ | ❓❓❓❓❓ |
+| **Uniqueness** | ❓❓❓ | ❓❓❓❓ | ❓❓❓❓❓ | ❓❓❓ |
+| **Maintenance** | ❓❓❓❓❓ | ❓❓❓ | ❓❓ | ❓❓❓ |
 
 ---
 
@@ -263,7 +263,7 @@ interface ModularCharacter {
 **Implementation**:
 - Canvas-based pixel art editor
 - Custom textures for head, torso, arms, legs
-- Subscription-tier access (basic → pro)
+- Subscription-tier access (basic ❓ pro)
 - Equipment visualization overlays
 - Export/import pixel art
 - Color palette system

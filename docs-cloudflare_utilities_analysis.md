@@ -46,7 +46,7 @@
 - ✅ Bandwidth-efficient (minimal server requests)
 - ✅ Secure (device-based authentication)
 
-### Library Recommendation: **Lexical by Meta** ⭐ (User Requested)
+### Library Recommendation: **Lexical by Meta** ❓ (User Requested)
 
 **Why Lexical:**
 - **Modern & Performant**: Built by Meta/Facebook, actively maintained
@@ -89,8 +89,8 @@
 │  │  │  Svelte Wrapper: Bridge reactivity          │ │  │
 │  │  └──────────────────────────────────────────────┘ │  │
 │  └──────────────────────────────────────────────────┘  │
-│                    ↓ Auto-save (debounced 30-60s)        │
-│                    ↓ Local-first (IndexedDB)             │
+│                    ❓ Auto-save (debounced 30-60s)        │
+│                    ❓ Local-first (IndexedDB)             │
 └────────────────────┼────────────────────────────────────┘
                      │
                      │ POST /notes/save (on-demand sync)
@@ -270,8 +270,8 @@ export class MermaidNode extends DecoratorNode<HTMLElement> {
 - **Write Queuing**: Queue saves and batch them when possible
 
 ### Estimated Bandwidth & KV Usage
-- **Per Save**: ~10-50KB (compressed) → ~3-15KB actual
-- **Per Load**: ~10-50KB (compressed) → ~3-15KB actual
+- **Per Save**: ~10-50KB (compressed) ❓ ~3-15KB actual
+- **Per Load**: ~10-50KB (compressed) ❓ ~3-15KB actual
 - **KV Writes**: 1 write per save (with optimization: only on actual changes)
 - **Daily Usage Estimate**:
   - **Optimistic** (manual saves only): ~10-20 saves/day = ~20 KV writes/day ✅
@@ -307,7 +307,7 @@ export class MermaidNode extends DecoratorNode<HTMLElement> {
 
 **Implementation**:
 - Generate short codes (6-8 characters)
-- Store mappings in KV: `short_{code}` → `full_url`
+- Store mappings in KV: `short_{code}` ❓ `full_url`
 - Edge caching for popular redirects
 - Analytics tracking (optional)
 
@@ -409,7 +409,7 @@ export class MermaidNode extends DecoratorNode<HTMLElement> {
 ## 🎯 Recommended Implementation Priority
 
 ### Phase 1: Core Utilities (Week 1-2)
-1. **Rich Text Editor with Mermaid** ⭐ (Highest priority)
+1. **Rich Text Editor with Mermaid** ❓ (Highest priority)
    - Most requested feature
    - High user value
    - Moderate bandwidth usage

@@ -35,7 +35,7 @@ https://auth.idling.app,https://api.idling.app,https://customer.idling.app,https
 
 ---
 
-## 🛠️ Development Configuration (includes localhost)
+## ❓❓ Development Configuration (includes localhost)
 
 ### 1. Mods API
 

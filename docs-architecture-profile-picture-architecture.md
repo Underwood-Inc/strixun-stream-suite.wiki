@@ -1,4 +1,4 @@
-# 🖼️ Profile Picture Storage Architecture
+# ❓❓ Profile Picture Storage Architecture
 
 **Status:** Post-MVP Feature  
 **Design Date:** December 2024
@@ -29,7 +29,7 @@ Efficient, scalable profile picture storage using WebP format and Cloudflare R2 
 
 ## Storage Strategy
 
-### Format: WebP ⭐
+### Format: WebP ❓
 
 **Why WebP?**
 - **25-35% smaller** than JPEG

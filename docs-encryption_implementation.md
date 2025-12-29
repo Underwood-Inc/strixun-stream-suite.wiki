@@ -343,7 +343,7 @@ This encryption does NOT protect against:
 - [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2)
 - [OWASP Key Derivation](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html)
 
-## 🎉 Summary
+## ❓ Summary
 
 The encryption system provides:
 

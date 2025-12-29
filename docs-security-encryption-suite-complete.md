@@ -50,7 +50,7 @@ serverless/shared/encryption/
 
 ---
 
-## 📖 Usage Examples
+## ❓ Usage Examples
 
 ### **Basic JWT Encryption:**
 ```typescript
@@ -108,22 +108,22 @@ async function handleRoute(
 ### **Encryption Flow:**
 ```
 Data
-  ↓ [Party1 Encrypt with JWT]
+  ❓ [Party1 Encrypt with JWT]
 Encrypted Layer 1
-  ↓ [Party2 Encrypt with Request Key]
+  ❓ [Party2 Encrypt with Request Key]
 Encrypted Layer 2
-  ↓ [Party3 Encrypt with Custom Key]
+  ❓ [Party3 Encrypt with Custom Key]
 Encrypted Layer 3 (Final)
 ```
 
 ### **Decryption Flow:**
 ```
 Encrypted Layer 3 (Final)
-  ↓ [Party3 Decrypt with Custom Key]
+  ❓ [Party3 Decrypt with Custom Key]
 Encrypted Layer 2
-  ↓ [Party2 Decrypt with Request Key]
+  ❓ [Party2 Decrypt with Request Key]
 Encrypted Layer 1
-  ↓ [Party1 Decrypt with JWT]
+  ❓ [Party1 Decrypt with JWT]
 Data
 ```
 

@@ -15,14 +15,14 @@
 │  └─ Your frontend app (HTML/JS)                        │
 │     └─ WebRTC client code                              │
 └─────────────────────────────────────────────────────────┘
-                          ↓ (Signaling only)
+                          ❓ (Signaling only)
 ┌─────────────────────────────────────────────────────────┐
 │  Cloudflare Worker (Signaling Server)                    │
 │  └─ Handles initial connection setup                    │
 │     └─ Exchanges WebRTC offer/answer                    │
 │     └─ Minimal server load (just signaling)             │
 └─────────────────────────────────────────────────────────┘
-                          ↓ (After signaling)
+                          ❓ (After signaling)
 ┌─────────────────────────────────────────────────────────┐
 │  Peer-to-Peer Connection (Direct Browser-to-Browser)    │
 │  └─ Audio/video streams go DIRECTLY between peers       │
@@ -111,16 +111,16 @@ stream.getAudioTracks().forEach(track => {
 
 ### Your Current Setup (Chat)
 ```
-Browser 1 ←→ Cloudflare Worker (signaling) ←→ Browser 2
-           ↓ (after signaling)
-Browser 1 ←→ Direct P2P (data channel) ←→ Browser 2
+Browser 1 ❓❓ Cloudflare Worker (signaling) ❓❓ Browser 2
+           ❓ (after signaling)
+Browser 1 ❓❓ Direct P2P (data channel) ❓❓ Browser 2
 ```
 
 ### VoIP Setup (Same Pattern)
 ```
-Browser 1 ←→ Cloudflare Worker (signaling) ←→ Browser 2
-           ↓ (after signaling)
-Browser 1 ←→ Direct P2P (audio stream) ←→ Browser 2
+Browser 1 ❓❓ Cloudflare Worker (signaling) ❓❓ Browser 2
+           ❓ (after signaling)
+Browser 1 ❓❓ Direct P2P (audio stream) ❓❓ Browser 2
 ```
 
 **Key Point**: The signaling is the same! Only the media type changes.
@@ -179,7 +179,7 @@ Create a new worker specifically for VoIP:
 - **Bandwidth**: Handled by users' ISPs (not your server)
 - **Estimated**: $0-5/month (same as chat)
 
-**Key Benefit**: P2P means **zero server costs for media**! 🎉
+**Key Benefit**: P2P means **zero server costs for media**! ❓
 
 ---
 
@@ -354,12 +354,12 @@ const room = await api.post('/signaling/create-room', {
 - 🚀 Can reuse existing room system
 - 🚀 Same authentication (JWT)
 
-### 💰 Cost-Effective
-- 💰 Free signaling (Cloudflare free tier)
-- 💰 Free media (P2P, no server)
-- 💰 Estimated: $0-5/month
+### ❓ Cost-Effective
+- ❓ Free signaling (Cloudflare free tier)
+- ❓ Free media (P2P, no server)
+- ❓ Estimated: $0-5/month
 
-**P2P VoIP is a perfect fit for your serverless architecture!** 🎉
+**P2P VoIP is a perfect fit for your serverless architecture!** ❓
 
 ---
 

@@ -23,7 +23,7 @@ Here's why:
 ### 3. **HTTPS Enforcement is Safe**
 - GitHub Pages **already uses HTTPS by default**
 - All GitHub Pages URLs are `https://username.github.io/...`
-- The HTTPS enforcement only upgrades HTTP → HTTPS (which won't happen on GitHub Pages)
+- The HTTPS enforcement only upgrades HTTP ❓ HTTPS (which won't happen on GitHub Pages)
 - Localhost/127.0.0.1 exceptions allow local development
 
 ### 4. **Graceful Degradation**
@@ -59,7 +59,7 @@ Only then does encryption become active.
 ### HTTPS Enforcement
 
 ```typescript
-// secureFetch automatically upgrades HTTP → HTTPS
+// secureFetch automatically upgrades HTTP ❓ HTTPS
 export async function secureFetch(url: string, options: RequestInit = {}): Promise<Response> {
   const secureUrl = enforceHTTPS(url);
   // GitHub Pages URLs are already HTTPS, so no change
@@ -123,7 +123,7 @@ The Web Crypto API is:
 
 **Handled**:
 - Localhost/127.0.0.1 exceptions allow local development
-- HTTP → HTTPS upgrade for production URLs
+- HTTP ❓ HTTPS upgrade for production URLs
 - Warnings logged but app continues
 
 ### 4. Service Worker Caching
@@ -165,5 +165,5 @@ Before deploying, verify:
 4. Enable encryption (optional)
 5. Verify encrypted data works correctly
 
-**Everything should work exactly as before, with encryption as an optional security feature!** 🎉
+**Everything should work exactly as before, with encryption as an optional security feature!** ❓
 

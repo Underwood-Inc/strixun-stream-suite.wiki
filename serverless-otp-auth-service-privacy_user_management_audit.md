@@ -1,4 +1,4 @@
-# Privacy & User Management System - Comprehensive Audit & Implementation Plan 🔒⚓
+# Privacy & User Management System - Comprehensive Audit & Implementation Plan 🔒❓
 
 > **Complete audit of privacy features, user preferences, customer creation, and sensitive data access request system**
 
@@ -322,7 +322,7 @@ This document provides a comprehensive audit of the privacy and user management 
 
 ---
 
-## 🏗️ Architecture Recommendations
+## ❓❓ Architecture Recommendations
 
 ### 1. Customer API Worker (Dedicated)
 
@@ -600,17 +600,17 @@ interface User {
 
 ```
 User Login (OTP)
-    ↓
+    ❓
 Verify OTP
-    ↓
+    ❓
 Check Customer Exists (by email)
-    ↓
+    ❓
 [If Not Exists]
-    ↓
+    ❓
 Generate Customer ID
-    ↓
+    ❓
 Generate Random Display Name
-    ↓
+    ❓
 Create Customer Object:
   - customerId
   - email
@@ -618,20 +618,20 @@ Create Customer Object:
   - subscriptions: []
   - tier: 'free'
   - flairs: []
-    ↓
+    ❓
 Store in CUSTOMER_KV
-    ↓
+    ❓
 Create User Object:
   - userId
   - email
   - displayName (from customer)
   - displayNameHistory: [{name, changedAt, reason: 'auto-generated'}]
   - preferences: {emailVisibility: 'private', ...}
-    ↓
+    ❓
 Store in OTP_AUTH_KV
-    ↓
+    ❓
 Create JWT (includes customerId)
-    ↓
+    ❓
 Return JWT to User
 ```
 
@@ -639,25 +639,25 @@ Return JWT to User
 
 ```
 Super Admin Creates Request
-    ↓
+    ❓
 Request Stored (status: 'pending')
-    ↓
+    ❓
 [Optional] Notify User
-    ↓
+    ❓
 Super Admin Approves Request
-    ↓
+    ❓
 Generate Decryption Key
-    ↓
+    ❓
 Encrypt Key with Requester's JWT
-    ↓
+    ❓
 Store Request (status: 'approved', decryptionKey)
-    ↓
+    ❓
 Requester Retrieves Request
-    ↓
+    ❓
 Decrypt Key with Requester's JWT
-    ↓
+    ❓
 Use Key + User's JWT to Decrypt Data
-    ↓
+    ❓
 Return Decrypted Data
 ```
 
@@ -734,7 +734,7 @@ Return Decrypted Data
 
 ---
 
-**Status:** ⏸️ **AWAITING INSTRUCTIONS** - Ready to proceed with implementation
+**Status:** ❓❓ **AWAITING INSTRUCTIONS** - Ready to proceed with implementation
 
 **Next Steps:**
 1. Review this audit

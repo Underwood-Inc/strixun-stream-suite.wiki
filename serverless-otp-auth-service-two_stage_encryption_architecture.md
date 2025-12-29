@@ -1,4 +1,4 @@
-# Two-Stage Encryption Architecture 🔒🔒⚓
+# Two-Stage Encryption Architecture 🔒🔒❓
 
 > **Double encryption system where data owners control access to their sensitive information**
 
@@ -74,15 +74,15 @@
 
 ```
 User's Email: "user@example.com"
-    ↓
+    ❓
 Stage 1: Encrypt with User's JWT
-    ↓
+    ❓
 Stage 1 Encrypted Data
-    ↓
+    ❓
 Stage 2: Encrypt with Request Key
-    ↓
+    ❓
 Double-Encrypted Email Object
-    ↓
+    ❓
 Stored in Response
 ```
 
@@ -90,17 +90,17 @@ Stored in Response
 
 ```
 Double-Encrypted Email Object
-    ↓
+    ❓
 User has their JWT (Stage 1 key)
-    ↓
+    ❓
 User has request key (from approved request OR generated for self-access)
-    ↓
+    ❓
 Stage 2: Decrypt with Request Key
-    ↓
+    ❓
 Stage 1 Encrypted Data
-    ↓
+    ❓
 Stage 1: Decrypt with User's JWT
-    ↓
+    ❓
 Decrypted Email: "user@example.com"
 ```
 
@@ -108,19 +108,19 @@ Decrypted Email: "user@example.com"
 
 ```
 Double-Encrypted Email Object
-    ↓
+    ❓
 Requester has User's JWT (from request context)
-    ↓
+    ❓
 Requester has Request Key (from approved request, encrypted with requester's JWT)
-    ↓
+    ❓
 Decrypt Request Key with Requester's JWT
-    ↓
+    ❓
 Stage 2: Decrypt with Request Key
-    ↓
+    ❓
 Stage 1 Encrypted Data
-    ↓
+    ❓
 Stage 1: Decrypt with User's JWT
-    ↓
+    ❓
 Decrypted Email: "user@example.com"
 ```
 
@@ -176,7 +176,7 @@ Authorization: Bearer <requester_jwt_token>
 
 ---
 
-## 🛠️ Implementation Details
+## ❓❓ Implementation Details
 
 ### Response Building
 
@@ -264,10 +264,10 @@ if (userPreferences.emailVisibility === 'private') {
 ## 📋 Next Steps
 
 1. ✅ **DONE:** Created two-stage encryption utilities
-2. ⏳ **TODO:** Create request system handlers
-3. ⏳ **TODO:** Update response builders to use double-encryption for sensitive fields
-4. ⏳ **TODO:** Create user approval endpoints
-5. ⏳ **TODO:** Integrate with user preferences (email visibility)
+2. ❓ **TODO:** Create request system handlers
+3. ❓ **TODO:** Update response builders to use double-encryption for sensitive fields
+4. ❓ **TODO:** Create user approval endpoints
+5. ❓ **TODO:** Integrate with user preferences (email visibility)
 
 ---
 

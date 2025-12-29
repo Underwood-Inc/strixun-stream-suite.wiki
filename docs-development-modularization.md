@@ -2,7 +2,7 @@
 
 ## Summary
 
-**Status**: 🚧 **IN PROGRESS** - Core modules extracted, refactored worker ready for testing
+**Status**: ❓ **IN PROGRESS** - Core modules extracted, refactored worker ready for testing
 
 ## Files Created ✅
 
@@ -49,7 +49,7 @@
   - ✅ `serverless/url-shortener/worker.js` - Should import from shared
   - ✅ `serverless/chat-signaling/worker.js` - Should import from shared
 
-## Remaining Work ⏳
+## Remaining Work ❓
 
 ### High Priority
 
@@ -64,12 +64,12 @@
    - **Backup**: Keep original as `worker.js.backup` for reference
    - **Test**: Verify all endpoints work after replacement
 
-3. **Update URL Shortener** (1628 lines → ~300)
+3. **Update URL Shortener** (1628 lines ❓ ~300)
    - Extract handlers to `serverless/url-shortener/handlers/`
    - Extract utils to `serverless/url-shortener/utils/`
    - Use shared `cors.js` and `auth.js`
 
-4. **Update Chat Signaling** (915 lines → ~300)
+4. **Update Chat Signaling** (915 lines ❓ ~300)
    - Extract handlers to `serverless/chat-signaling/handlers/`
    - Extract utils to `serverless/chat-signaling/utils/`
    - Use shared `cors.js` and `auth.js`
@@ -90,8 +90,8 @@
 | File | Before | After (Target) | Status |
 |------|--------|----------------|--------|
 | `serverless/worker.js` | 3277 lines | ~250 lines | ✅ Refactored (as `.refactored.js`) |
-| `serverless/url-shortener/worker.js` | 1628 lines | ~300 lines | ⏳ Pending |
-| `serverless/chat-signaling/worker.js` | 915 lines | ~300 lines | ⏳ Pending |
+| `serverless/url-shortener/worker.js` | 1628 lines | ~300 lines | ❓ Pending |
+| `serverless/chat-signaling/worker.js` | 915 lines | ~300 lines | ❓ Pending |
 | `serverless/otp-auth-service/worker.js` | 25 lines | 25 lines | ✅ Already modular |
 
 ## Next Steps

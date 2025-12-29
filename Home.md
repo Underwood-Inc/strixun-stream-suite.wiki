@@ -1,6 +1,6 @@
 # Welcome to Strixun Stream Suite Documentation
 
-# 🎬 Strixun's Stream Suite
+# ❓ Strixun's Stream Suite
 
 <div align="center">
 
@@ -8,12 +8,13 @@
 ![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
 ![OBS Studio](https://img.shields.io/badge/OBS%20Studio-28%2B-orange?style=for-the-badge&logo=obsstudio)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey?style=for-the-badge)
+![Coverage](https://codecov.io/gh/Underwood-Inc/strixun-stream-suite/branch/master/graph/badge.svg)
 
 **A comprehensive OBS Studio production toolkit for professional streaming**
 
 *Source animations, layout presets, text cycling, and Twitch integration - all in one powerful suite*
 
-[🚀 Quick Start](#-quick-start) • [📖 Documentation](#-documentation) • [🐛 Issues](https://github.com/Underwood-Inc/strixun-stream-suite/issues) • [💬 Discussions](https://github.com/Underwood-Inc/strixun-stream-suite/discussions)
+[🚀 Quick Start](#-quick-start) • [❓ Documentation](#-documentation) • [🐛 Issues](https://github.com/Underwood-Inc/strixun-stream-suite/issues) • [💬 Discussions](https://github.com/Underwood-Inc/strixun-stream-suite/discussions)
 
 </div>
 
@@ -23,11 +24,11 @@
 
 **Strixun's Stream Suite** is a professional streaming toolkit that helps content creators automate and enhance their live streams. It provides:
 
-- 🎭 **Source Animations** - Smooth fade, slide, zoom, and pop effects
+- ❓ **Source Animations** - Smooth fade, slide, zoom, and pop effects
 - 🔄 **Source Swaps** - Animated position swapping between sources
-- 📐 **Layout Presets** - Save and apply entire scene layouts instantly
+- ❓ **Layout Presets** - Save and apply entire scene layouts instantly
 - 📝 **Text Cycler** - Cycle text with animated transitions
-- 🎬 **Twitch Clips Player** - Auto-play clips during BRB screens
+- ❓ **Twitch Clips Player** - Auto-play clips during BRB screens
 - 🎛️ **Unified Control Panel** - One dock to control everything
 
 ---
@@ -51,7 +52,7 @@ https://underwood-inc.github.io/strixun-stream-suite
 #### Step 2: Add to OBS Studio as a Dock
 
 1. Open **OBS Studio**
-2. Go to **View → Docks → Custom Browser Docks**
+2. Go to **View ❓ Docks ❓ Custom Browser Docks**
 3. Click **"+"** to add a new dock
 4. Enter a name (e.g., "Stream Suite")
 5. Paste your GitHub Pages URL: `https://underwood-inc.github.io/strixun-stream-suite`
@@ -62,15 +63,15 @@ https://underwood-inc.github.io/strixun-stream-suite
 The control panel will automatically attempt to connect to OBS via WebSocket. Make sure:
 
 - OBS Studio is running
-- WebSocket Server is enabled in **OBS → Tools → WebSocket Server Settings**
+- WebSocket Server is enabled in **OBS ❓ Tools ❓ WebSocket Server Settings**
 - Default port is **4455** (or configure custom port)
 
 #### Step 4: Install Scripts (First Time Only)
 
-1. In the control panel dock, click the **📥 Install** tab
+1. In the control panel dock, click the **❓ Install** tab
 2. Follow the installation wizard
 3. Restart OBS Studio when prompted
-4. Configure your scripts in the **📜 Scripts** tab
+4. Configure your scripts in the **❓ Scripts** tab
 
 ---
 
@@ -144,7 +145,7 @@ The control panel will automatically attempt to connect to OBS via WebSocket. Ma
 ├─────────────────────────────────────────────────────────────┤
 │  File  Edit  View  Docks  Tools  Help                       │
 │                                                             │
-│  View → Docks → Custom Browser Docks → [+]                  │
+│  View ❓ Docks ❓ Custom Browser Docks ❓ [+]                  │
 │                                                             │
 │  ┌────────────────────────────────────────────────────────┐ │
 │  │  Add Custom Browser Dock                               │ │
@@ -188,14 +189,14 @@ The control panel will automatically attempt to connect to OBS via WebSocket. Ma
 
 | Feature | Description |
 |---------|-------------|
-| **🎭 Source Animations** | Fade, slide, zoom, pop effects on visibility toggle |
+| **❓ Source Animations** | Fade, slide, zoom, pop effects on visibility toggle |
 | **🔄 Source Swap** | Swap position and size of two sources with animation |
-| **📐 Source Layouts** | Save and apply layout presets with multi-source animation |
+| **❓ Source Layouts** | Save and apply layout presets with multi-source animation |
 | **📝 Text Cycler** | Cycle text with animated transitions (obfuscate, typewriter, glitch, wave) |
 | **⚡ Quick Controls** | Hotkey to cycle aspect override mode |
-| **📜 Script Manager** | Unified dashboard for all animation scripts |
+| **❓ Script Manager** | Unified dashboard for all animation scripts |
 | **🎛️ Control Panel** | Web-based dock UI to control everything |
-| **🎬 Twitch Clips Player** | Auto-play Twitch clips with chat command support |
+| **❓ Twitch Clips Player** | Auto-play Twitch clips with chat command support |
 | **🎨 Scrollbar Customizer** | Free CDN-hosted tool to customize scrollbars on any website |
 
 ---
@@ -216,16 +217,16 @@ If you prefer to install scripts manually:
    - **Windows:** `%AppData%\obs-studio\basic\scripts\`
    - **macOS:** `~/Library/Application Support/obs-studio/basic/scripts/`
    - **Linux:** `~/.config/obs-studio/basic/scripts/`
-3. **In OBS:** `Tools → Scripts → + → Select all .lua files`
+3. **In OBS:** `Tools ❓ Scripts ❓ + ❓ Select all .lua files`
 4. **Add the control panel** as a Custom Browser Dock (use local file path or GitHub Pages URL)
 
 ---
 
-## 📖 Documentation
+## ❓ Documentation
 
 Comprehensive documentation is available in the [`docs/`](./docs/) directory:
 
-### 📘 For Everyone
+### ❓ For Everyone
 - **[Product Overview](./docs/PRODUCT_OVERVIEW.md)** - Understand what Strixun Stream Suite does (non-technical)
 - **[Scrollbar Customizer](./serverless/SCROLLBAR_CUSTOMIZER.md)** - Free CDN tool to customize scrollbars on any website (super beginner-friendly!)
 
@@ -233,6 +234,24 @@ Comprehensive documentation is available in the [`docs/`](./docs/) directory:
 - **[Technical Architecture](./docs/TECHNICAL_ARCHITECTURE.md)** - Complete system architecture
 - **[API Reference](./docs/API_REFERENCE.md)** - Complete API documentation
 - **[Deployment Guide](./docs/DEPLOYMENT.md)** - CI/CD workflows and deployment
+
+#### Development Scripts
+
+Run all build and check scripts across all projects to verify everything compiles correctly:
+
+```bash
+pnpm check:all
+```
+
+This script runs:
+- Root project: TypeScript checks, linting, and build
+- Control Panel: TypeScript build and linting
+- Mods Hub: TypeScript build and linting
+- OTP Login: All build variants (vanilla, React, Svelte)
+- OTP Auth Service: Svelte checks and build
+- OTP Auth Dashboard: Svelte checks and build
+- OTP Auth SDK: TypeScript build
+- URL Shortener App: Vite build
 
 See [docs/README.md](./docs/README.md) for a complete documentation index.
 
@@ -243,10 +262,10 @@ See [docs/README.md](./docs/README.md) for a complete documentation index.
 **Scripts not appearing in OBS?**
 - Ensure `.lua` files are in the correct scripts folder
 - Restart OBS after adding scripts
-- Check `Tools → Scripts` for error messages
+- Check `Tools ❓ Scripts` for error messages
 
 **Control panel not connecting?**
-- Verify OBS WebSocket Server is enabled (`Tools → WebSocket Server Settings`)
+- Verify OBS WebSocket Server is enabled (`Tools ❓ WebSocket Server Settings`)
 - Check that port 4455 is not blocked by firewall
 - Try restarting OBS Studio
 
@@ -261,7 +280,7 @@ See [docs/README.md](./docs/README.md) for a complete documentation index.
 
 ---
 
-## 📜 Version History
+## ❓ Version History
 
 ### Control Panel
 - **v1.3.0** - Current version
@@ -285,9 +304,9 @@ MIT License - feel free to use and modify.
 
 <div align="center">
 
-**Made with ❤️ for the streaming community**
+**Made with ❓❓ for the streaming community**
 
-[⭐ Star this repo](https://github.com/Underwood-Inc/strixun-stream-suite) • [🐛 Report Bug](https://github.com/Underwood-Inc/strixun-stream-suite/issues) • [💡 Request Feature](https://github.com/Underwood-Inc/strixun-stream-suite/issues)
+[❓ Star this repo](https://github.com/Underwood-Inc/strixun-stream-suite) • [🐛 Report Bug](https://github.com/Underwood-Inc/strixun-stream-suite/issues) • [💡 Request Feature](https://github.com/Underwood-Inc/strixun-stream-suite/issues)
 
 </div>
 

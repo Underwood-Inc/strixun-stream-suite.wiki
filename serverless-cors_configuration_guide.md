@@ -25,12 +25,12 @@ This document provides **exact commands and values** to configure CORS for each 
 
 | From (Origin) | To (Service) | Purpose | Required CORS |
 |--------------|--------------|---------|---------------|
-| `mods.idling.app` | `mods-api.idling.app` | Frontend → API calls | ✅ **CRITICAL** |
-| `mods.idling.app` | `auth.idling.app` | Frontend → Login/Auth | ✅ **CRITICAL** |
-| `auth.idling.app` | `customer.idling.app` | Dashboard → Customer data | ✅ **CRITICAL** |
-| `auth.idling.app` | `mods-api.idling.app` | Auth verification | 🟠 HIGH |
-| `api.idling.app` | `mods-api.idling.app` | API integration | 🟠 HIGH |
-| `api.idling.app` | `customer.idling.app` | API integration | 🟠 HIGH |
+| `mods.idling.app` | `mods-api.idling.app` | Frontend ❓ API calls | ✅ **CRITICAL** |
+| `mods.idling.app` | `auth.idling.app` | Frontend ❓ Login/Auth | ✅ **CRITICAL** |
+| `auth.idling.app` | `customer.idling.app` | Dashboard ❓ Customer data | ✅ **CRITICAL** |
+| `auth.idling.app` | `mods-api.idling.app` | Auth verification | ❓ HIGH |
+| `api.idling.app` | `mods-api.idling.app` | API integration | ❓ HIGH |
+| `api.idling.app` | `customer.idling.app` | API integration | ❓ HIGH |
 | `game.idling.app` | `mods-api.idling.app` | Game features | 🟡 MEDIUM |
 | `game.idling.app` | `customer.idling.app` | Game features | 🟡 MEDIUM |
 | `localhost:3001` | `mods-api.idling.app` | Local dev | ✅ **CRITICAL** |
@@ -225,19 +225,19 @@ fi
 echo -e "${YELLOW}Configuring mods-api...${NC}"
 cd serverless/mods-api
 echo "$ORIGINS" | wrangler secret put ALLOWED_ORIGINS
-echo -e "${GREEN}✓ mods-api configured${NC}\n"
+echo -e "${GREEN}❓ mods-api configured${NC}\n"
 
 # OTP Auth Service
 echo -e "${YELLOW}Configuring otp-auth-service...${NC}"
 cd ../otp-auth-service
 echo "$ORIGINS" | wrangler secret put ALLOWED_ORIGINS
-echo -e "${GREEN}✓ otp-auth-service configured${NC}\n"
+echo -e "${GREEN}❓ otp-auth-service configured${NC}\n"
 
 # Customer API
 echo -e "${YELLOW}Configuring customer-api...${NC}"
 cd ../customer-api
 echo "$ORIGINS" | wrangler secret put ALLOWED_ORIGINS
-echo -e "${GREEN}✓ customer-api configured${NC}\n"
+echo -e "${GREEN}❓ customer-api configured${NC}\n"
 
 echo -e "${GREEN}All services configured!${NC}"
 ```
@@ -259,13 +259,13 @@ chmod +x serverless/configure-cors.sh
 |--------|---------|----------|-------|
 | `https://mods.idling.app` | All | 🔴 CRITICAL | Frontend (Mods Hub) |
 | `https://auth.idling.app` | All | 🔴 CRITICAL | Auth service (dashboard) |
-| `https://api.idling.app` | All | 🟠 HIGH | Main API worker |
-| `https://customer.idling.app` | All | 🟠 HIGH | Customer API |
-| `https://game.idling.app` | All | 🟠 HIGH | Game API |
+| `https://api.idling.app` | All | ❓ HIGH | Main API worker |
+| `https://customer.idling.app` | All | ❓ HIGH | Customer API |
+| `https://game.idling.app` | All | ❓ HIGH | Game API |
 | `https://s.idling.app` | All | 🟡 MEDIUM | URL shortener |
 | `https://chat.idling.app` | All | 🟡 MEDIUM | Chat signaling |
-| `https://idling.app` | All | 🟠 HIGH | Root domain |
-| `https://www.idling.app` | All | 🟠 HIGH | WWW subdomain |
+| `https://idling.app` | All | ❓ HIGH | Root domain |
+| `https://www.idling.app` | All | ❓ HIGH | WWW subdomain |
 
 ### Development Origins (Additional)
 

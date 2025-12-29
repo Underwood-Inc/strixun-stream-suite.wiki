@@ -1,6 +1,6 @@
 # Idle Game System Architecture
 
-> **Comprehensive idle/mini-game system with RPG elements, loot boxes, and OTP integration** 🎮✨
+> **Comprehensive idle/mini-game system with RPG elements, loot boxes, and OTP integration** ❓✨
 
 ---
 
@@ -18,7 +18,7 @@ This document describes the architecture for an agnostic idle game overlay compo
 
 ---
 
-## 🏗️ Architecture
+## ❓❓ Architecture
 
 ### Component Structure
 
@@ -47,7 +47,7 @@ shared-components/
 
 ---
 
-## 🎲 Loot System (Path of Exile Style)
+## ❓ Loot System (Path of Exile Style)
 
 ### Prefix/Suffix Generation
 
@@ -197,7 +197,7 @@ interface IdleProgress {
 
 ---
 
-## 🎮 Gameplay Loops
+## ❓ Gameplay Loops
 
 ### Quests
 
@@ -284,7 +284,7 @@ interface GameSaveState {
 
 ---
 
-## 🛒 Marketplace Integration
+## ❓ Marketplace Integration
 
 Leverages existing marketplace system from `idling.app__UI`:
 

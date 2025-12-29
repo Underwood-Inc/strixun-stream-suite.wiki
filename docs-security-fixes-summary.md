@@ -129,7 +129,7 @@
    ```
 
 2. **Add to GitHub Secrets:**
-   - Go to: Repository → Settings → Secrets and variables → Actions
+   - Go to: Repository ❓ Settings ❓ Secrets and variables ❓ Actions
    - Add: `JWT_SECRET` (paste generated secret)
 
 3. **Set in Cloudflare Workers:**

@@ -235,7 +235,7 @@ Part of the Strixun Stream Suite project. Free to use on any website.
 
 ---
 
-## 🆘 Need Help?
+## ❓ Need Help?
 
 If you run into any issues:
 1. Check the troubleshooting section above
@@ -244,4 +244,4 @@ If you run into any issues:
 
 ---
 
-**Made with ❤️ for the web community**
+**Made with ❓❓ for the web community**

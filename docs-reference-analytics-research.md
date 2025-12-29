@@ -61,7 +61,7 @@ The OTP Auth service already tracks comprehensive analytics:
 
 ## 📦 Library Options Analysis
 
-### Option 1: Observable Plot ⭐ **RECOMMENDED**
+### Option 1: Observable Plot ❓ **RECOMMENDED**
 
 **Bundle Size**: ~30KB gzipped  
 **License**: ISC (MIT-like)  
@@ -442,5 +442,5 @@ If bundle size is critical, consider lightweight custom SVG components:
 
 ---
 
-**Status**: ⏸️ **AWAITING APPROVAL** - Ready for implementation once approved
+**Status**: ❓❓ **AWAITING APPROVAL** - Ready for implementation once approved
 

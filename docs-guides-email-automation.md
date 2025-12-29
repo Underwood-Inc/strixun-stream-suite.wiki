@@ -30,7 +30,7 @@
 
 ---
 
-## 🤔 Why Not Use ProtonMail for Automated Sending?
+## ❓ Why Not Use ProtonMail for Automated Sending?
 
 ### Problem 1: No API
 ProtonMail doesn't provide a REST API for sending emails. You'd need to:
@@ -92,7 +92,7 @@ SMTP requires:
    - ✅ No SMTP configuration
    - ✅ No server setup
    - ✅ No email client configuration
-   - ✅ Just API key → send emails
+   - ✅ Just API key ❓ send emails
 
 3. **Automatic Everything**:
    - ✅ Automatic delivery
@@ -141,17 +141,17 @@ If you don't have a custom domain:
 
 ```
 User requests OTP
-    ↓
+    ❓
 Cloudflare Worker generates OTP
-    ↓
+    ❓
 Worker calls Resend API (one line of code)
-    ↓
+    ❓
 Resend automatically:
   - Sends email
   - Handles delivery
   - Retries if needed
   - Tracks status
-    ↓
+    ❓
 User receives email (automatic)
 ```
 
@@ -163,9 +163,9 @@ User receives email (automatic)
 
 ```
 User requests OTP
-    ↓
+    ❓
 Cloudflare Worker generates OTP
-    ↓
+    ❓
 Worker tries to:
   - Connect to SMTP server
   - Authenticate
@@ -174,7 +174,7 @@ Worker tries to:
   - Manage connections
   - Retry logic
   - Bounce handling
-    ↓
+    ❓
 Complex, error-prone, not ideal for Workers
 ```
 
@@ -288,7 +288,7 @@ async function handleRequestOTP(request, env) {
 2. **Add API key to Cloudflare Workers** (1 minute)
 3. **Start sending emails** (fully automated!)
 
-No ProtonMail needed for sending. Resend handles everything automatically! 🎉
+No ProtonMail needed for sending. Resend handles everything automatically! ❓
 
 ---
 

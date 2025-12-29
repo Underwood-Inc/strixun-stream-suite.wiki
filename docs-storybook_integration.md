@@ -54,7 +54,7 @@ The URL is injected during deployment via GitHub Actions.
 ### Component Name Mapping
 
 The component name should match the Storybook story title:
-- Component: `SearchBox` → Storybook: `Components/SearchBox` → URL: `/story/components-searchbox--default`
+- Component: `SearchBox` ❓ Storybook: `Components/SearchBox` ❓ URL: `/story/components-searchbox--default`
 
 ### Opening Storybook Programmatically
 
@@ -159,6 +159,8 @@ Potential improvements:
 - [ ] Component prop documentation inline
 - [ ] Usage examples in tooltip
 - [ ] Keyboard shortcuts for navigation
+
+
 
 
 

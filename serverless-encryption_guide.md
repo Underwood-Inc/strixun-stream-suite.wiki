@@ -28,17 +28,17 @@ Instead of building a traditional user/password database system, we implemented 
 │ Device A (Streaming PC)                                         │
 ├─────────────────────────────────────────────────────────────────┤
 │ User enters passphrase: "MyAwesomeStream2025!"                  │
-│   ↓                                                              │
+│   ❓                                                              │
 │ Client derives (via PBKDF2):                                    │
 │   - Encryption Key: [256-bit AES-GCM key]                       │
 │   - Storage Key: sss_pass_abc123... (hashed passphrase)         │
-│   ↓                                                              │
+│   ❓                                                              │
 │ Encrypt configs with AES-GCM-256                                │
 │   {encrypted: true, iv: "...", salt: "...", data: "..."}        │
-│   ↓                                                              │
+│   ❓                                                              │
 │ Upload to cloud under storage key                               │
 └─────────────────────────────────────────────────────────────────┘
-                              ↓
+                              ❓
 ┌──────────────────────────────────────────────────────────────────┐
 │ Cloudflare Worker (KV Storage)                                  │
 ├──────────────────────────────────────────────────────────────────┤
@@ -46,19 +46,19 @@ Instead of building a traditional user/password database system, we implemented 
 │ Key: sss_pass_abc123...                                          │
 │ Value: {encrypted: true, iv: "...", data: "...", ...}           │
 └──────────────────────────────────────────────────────────────────┘
-                              ↓
+                              ❓
 ┌─────────────────────────────────────────────────────────────────┐
 │ Device B (Gaming PC / Remote Connection)                        │
 ├─────────────────────────────────────────────────────────────────┤
 │ User enters SAME passphrase: "MyAwesomeStream2025!"             │
-│   ↓                                                              │
+│   ❓                                                              │
 │ Client derives SAME keys (deterministic)                        │
 │   - Encryption Key: [same 256-bit key]                          │
 │   - Storage Key: sss_pass_abc123... (same hash)                 │
-│   ↓                                                              │
+│   ❓                                                              │
 │ Fetch encrypted blob from same storage key                      │
-│   ↓                                                              │
-│ Decrypt with derived key → Original configs restored! ✅         │
+│   ❓                                                              │
+│ Decrypt with derived key ❓ Original configs restored! ✅         │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
@@ -153,7 +153,7 @@ const suggested = CloudEncryption.generateStrongPassphrase();
 - ❌ See your encryption key
 - ❌ Read your configs
 
-## 📖 Usage Examples
+## ❓ Usage Examples
 
 ### Basic Usage
 
@@ -210,7 +210,7 @@ try {
 }
 ```
 
-## 🆚 Comparison: Methods of Access
+## ❓ Comparison: Methods of Access
 
 | Method | Pros | Cons | Best For |
 |--------|------|------|----------|
@@ -267,7 +267,7 @@ const newSave = await CloudStorage.loadFromCloud('new_slot', passphrase);
 // ✅ Decrypts automatically
 ```
 
-## 🎓 Advanced: Passphrase Best Practices
+## ❓ Advanced: Passphrase Best Practices
 
 ### DO ✅
 - Use 12+ characters
@@ -283,7 +283,7 @@ const newSave = await CloudStorage.loadFromCloud('new_slot', passphrase);
 - Reuse passwords from other sites
 - Use short passphrases (<8 chars)
 
-## 🛠️ Technical Implementation
+## ❓❓ Technical Implementation
 
 ### Files Added
 - `assets/js/cloud-encryption.js` - Encryption module (~400 lines)
@@ -304,7 +304,7 @@ Uses modern browser cryptography (no external dependencies):
 - ✅ Edge 79+
 - ✅ OBS Browser Source (Chromium-based)
 
-## 🔮 Future Enhancements (Optional)
+## ❓ Future Enhancements (Optional)
 
 1. **Key Stretching:** Increase PBKDF2 iterations over time
 2. **Hardware Keys:** Add support for YubiKey, WebAuthn
@@ -312,7 +312,7 @@ Uses modern browser cryptography (no external dependencies):
 4. **Passphrase Recovery:** Encrypted backup codes
 5. **Share Access:** Encrypted key sharing between users
 
-## 🎉 Summary
+## ❓ Summary
 
 **Your question was spot-on!** Device-based auth wasn't enough for true cross-device access. Now you have:
 

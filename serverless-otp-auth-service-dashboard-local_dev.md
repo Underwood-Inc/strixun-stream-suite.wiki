@@ -91,7 +91,7 @@ dashboard/
 ## Troubleshooting
 
 **Port already in use?**
-- Change port in `vite.config.ts` → `server.port`
+- Change port in `vite.config.ts` ❓ `server.port`
 
 **API calls failing?**
 - Check `API_BASE_URL` in `api-client.ts`

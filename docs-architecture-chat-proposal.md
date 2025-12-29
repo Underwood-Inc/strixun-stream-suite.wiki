@@ -1,6 +1,6 @@
 # 🎯 Custom P2P Chat Client - Architecture Proposal
 
-**Ahoy there, ye brave developer!** 🧙‍♂️⚓ This here be the comprehensive proposal for buildin' a custom peer-to-peer chat client that be decoupled, agnostic, and scalable as the seven seas!
+**Ahoy there, ye brave developer!** ❓‍❓❓❓ This here be the comprehensive proposal for buildin' a custom peer-to-peer chat client that be decoupled, agnostic, and scalable as the seven seas!
 
 ## 📋 Overview
 
@@ -14,7 +14,7 @@ We're buildin' a **standalone chat service** that can be embedded in yer dashboa
 
 ---
 
-## 🏗️ Architecture Design
+## ❓❓ Architecture Design
 
 ### Core Principles
 
@@ -75,7 +75,7 @@ User A (Signaler)          Signaling Server          User B (Joiner)
 ### 2. Room Management
 
 **Room Lifecycle:**
-1. **Room Creation**: Broadcaster creates room → Gets room ID
+1. **Room Creation**: Broadcaster creates room ❓ Gets room ID
 2. **Room Discovery**: Active rooms stored in KV (minimal metadata)
 3. **Room Joining**: Users join via room ID or broadcaster username
 4. **Room Cleanup**: Room removed from KV when last user leaves
@@ -325,7 +325,7 @@ chat-service/
 
 ---
 
-## 💰 Cost Analysis
+## ❓ Cost Analysis
 
 ### Cloudflare Worker (Signaling)
 - **Free Tier**: 100,000 requests/day
@@ -356,7 +356,7 @@ chat-service/
 
 ---
 
-## 🔮 Future Enhancements
+## ❓ Future Enhancements
 
 - Voice/video chat (WebRTC media streams)
 - File sharing (P2P file transfer)
@@ -374,5 +374,5 @@ chat-service/
 4. Integrate with existing OAuth system
 5. Build UI components in Svelte
 
-**Let's build this thing!** ⚓🧙‍♂️
+**Let's build this thing!** ❓❓‍❓❓
 
